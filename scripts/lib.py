@@ -108,11 +108,35 @@ def node_tool(name):
     return None
 
 
+def transcriber():
+    """A Python that can import faster_whisper with its model already cached, or None."""
+    for exe in [config().get("asr_python"), shutil.which("python3")]:
+        if exe and Path(exe).exists():
+            try:
+                ok = subprocess.run([exe, "-c", "import faster_whisper,numpy;faster_whisper.utils.download_model('base.en',local_files_only=True)"],
+                                    capture_output=True, timeout=90).returncode == 0
+            except (OSError, subprocess.TimeoutExpired):
+                ok = False
+            if ok:
+                return exe
+    return None
+
+
+def node_package(name):
+    """A locally installed package directory, never a download."""
+    for d in [os.getcwd()] + config().get("node_projects", []):
+        p = Path(d) / "node_modules" / name / "package.json"
+        if p.exists():
+            return str(p.parent)
+    return None
+
+
 def environment():
     env = {"python": version("python3"), "node": version("node"), "npm": version("npm"), "npx": version("npx"),
            "ffmpeg": version("ffmpeg", "-version"), "ffprobe": version("ffprobe", "-version"),
            "say": shutil.which("say"), "manim": version("manim"),
-           "hyperframes": node_tool("hyperframes"), "remotion": node_tool("remotion")}
+           "hyperframes": node_tool("hyperframes"), "remotion": node_tool("remotion"), "three": node_package("three"),
+           "transcriber": transcriber()}
     for name, patterns in APPS.items():
         env[name] = any(glob.glob(p) for p in patterns)
     env["blender"] = env["blender"] or bool(shutil.which("blender"))

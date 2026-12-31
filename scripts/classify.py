@@ -24,6 +24,8 @@ STYLE_WORDS = {
     "cartoon-2d": r"cartoon|2d\b|hand[- ]drawn|doodle",
     "stickman": r"stick[- ]?(man|figure)",
     "3d": r"\b3d\b|three\.?js|blender|roblox",
+    "cinematic-3d": r"cinematic.{0,40}\b3d\b|photo-?real",
+    "character": r"character animat|character design",
     "low-poly": r"low[- ]?poly|ps1",
     "motion-graphics": r"motion graphic|infographic|motion design",
     "typography": r"kinetic|typograph",

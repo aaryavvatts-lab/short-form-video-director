@@ -43,7 +43,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gyoridavid/short-animation-skills"
+  "source": "https://github.com/gyoridavid/short-animation-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-styles",
@@ -85,7 +86,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/social-media-skills/remotion-shorts-skill"
+  "source": "https://github.com/social-media-skills/remotion-shorts-skill",
+  "license": "MIT"
  },
  {
   "name": "faceless-shorts",
@@ -111,7 +113,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Mohsinraza23/faceless-shorts"
+  "source": "https://github.com/Mohsinraza23/faceless-shorts",
+  "license": "MIT"
  },
  {
   "name": "faceless-shorts-bilalnaseer",
@@ -131,7 +134,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/bilalnaseer/faceless-youtube-shorts"
+  "source": "https://github.com/bilalnaseer/faceless-youtube-shorts",
+  "license": "none found"
  },
  {
   "name": "automate-linkedin",
@@ -150,7 +154,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "find-broll-blotato",
@@ -173,7 +178,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "brand-brief",
@@ -191,7 +197,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "make-video-blotato",
@@ -212,7 +219,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "edit-first-draft",
@@ -231,7 +239,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "sound-design-blotato",
@@ -252,7 +261,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "post-grader",
@@ -269,7 +279,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "repurpose",
@@ -288,7 +299,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "automate-instagram",
@@ -307,7 +319,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "viral-hooks",
@@ -324,7 +337,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "setup",
@@ -340,7 +354,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "post-scheduler",
@@ -356,7 +371,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "automate-facebook",
@@ -375,7 +391,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "apply-graphics",
@@ -394,7 +411,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "content-coach-blotato",
@@ -412,7 +430,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "personal-brand-os",
@@ -431,7 +450,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "automate-youtube",
@@ -450,7 +470,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "quality-check",
@@ -469,7 +490,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "generate",
@@ -491,7 +513,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "seo-agent",
@@ -508,7 +531,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "capture-broll",
@@ -528,7 +552,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "reaction-video",
@@ -545,7 +570,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "post-writer",
@@ -564,7 +590,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "reverse-engineer",
@@ -581,7 +608,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "automate-twitter",
@@ -600,7 +628,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blotato/contentskills"
+  "source": "https://github.com/blotato/contentskills",
+  "license": "MIT"
  },
  {
   "name": "broll",
@@ -617,7 +646,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "clips",
@@ -636,7 +666,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "editing",
@@ -653,7 +684,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "insta-audit",
@@ -670,7 +702,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "outliers",
@@ -687,7 +720,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "publish",
@@ -704,7 +738,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "short-editing",
@@ -725,7 +760,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "short-translate",
@@ -746,7 +782,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "steal",
@@ -763,7 +800,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "studio-script",
@@ -780,7 +818,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "studio-setup",
@@ -800,7 +839,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "vox",
@@ -820,7 +860,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "youtube-editing",
@@ -837,7 +878,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Melvynx/video-agent-skills"
+  "source": "https://github.com/Melvynx/video-agent-skills",
+  "license": "unknown"
  },
  {
   "name": "reverse-any-video",
@@ -857,7 +899,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "style-sampling",
@@ -880,7 +923,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "agent-wrapped",
@@ -901,7 +945,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "changelog-video",
@@ -920,7 +965,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "oversized-cursor",
@@ -938,7 +984,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "captions-overlay",
@@ -958,7 +1005,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "seam-craft",
@@ -977,7 +1025,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "cut-the-curve",
@@ -995,7 +1044,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "motion-doctrine",
@@ -1014,7 +1064,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "remotion-to-hyperframes",
@@ -1038,7 +1089,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "figma",
@@ -1059,7 +1111,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "media-use",
@@ -1078,7 +1131,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "slideshow",
@@ -1095,7 +1149,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/heygen-com/hyperframes"
+  "source": "https://github.com/heygen-com/hyperframes",
+  "license": "unknown"
  },
  {
   "name": "cut-mistakes",
@@ -1114,7 +1169,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "cut-silences",
@@ -1133,7 +1189,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "edit-video",
@@ -1155,7 +1212,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "gsap",
@@ -1171,7 +1229,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "hyperframes-video-beats",
@@ -1190,7 +1249,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "make-a-video",
@@ -1207,7 +1267,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "motion-showreel",
@@ -1227,7 +1288,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "short-form-edit",
@@ -1250,7 +1312,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "short-form-video",
@@ -1269,7 +1332,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "style-library",
@@ -1285,7 +1349,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "video-storytelling",
@@ -1307,7 +1372,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "website-to-hyperframes",
@@ -1325,7 +1391,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "hyperframes",
@@ -1346,7 +1413,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "hyperframes-cli",
@@ -1366,7 +1434,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "hyperframes-registry",
@@ -1386,7 +1455,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/nateherkai/herk-edit-kit"
+  "source": "https://github.com/nateherkai/herk-edit-kit",
+  "license": "unknown"
  },
  {
   "name": "motion-graphics-cskwork",
@@ -1407,7 +1477,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/cskwork/motion-graphics-skill"
+  "source": "https://github.com/cskwork/motion-graphics-skill",
+  "license": "MIT"
  },
  {
   "name": "motion-director",
@@ -1428,7 +1499,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hideewsj-maker/motion-skills"
+  "source": "https://github.com/hideewsj-maker/motion-skills",
+  "license": "none found"
  },
  {
   "name": "everything-video-editing",
@@ -1453,7 +1525,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/CodeWithYeasin/Everything-VideoEditing-Skill-EVS"
+  "source": "https://github.com/CodeWithYeasin/Everything-VideoEditing-Skill-EVS",
+  "license": "MIT"
  },
  {
   "name": "cartoon-shorts",
@@ -1476,7 +1549,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Matteoikarieth96/cartoon-shorts-skill"
+  "source": "https://github.com/Matteoikarieth96/cartoon-shorts-skill",
+  "license": "MIT"
  },
  {
   "name": "story-animator",
@@ -1497,7 +1571,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/deenukhan/story-animator"
+  "source": "https://github.com/deenukhan/story-animator",
+  "license": "MIT"
  },
  {
   "name": "stickman-shorts",
@@ -1545,7 +1620,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/krisuuu2/code-cartoon-skill"
+  "source": "https://github.com/krisuuu2/code-cartoon-skill",
+  "license": "MIT"
  },
  {
   "name": "code-animation",
@@ -1566,7 +1642,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/krisuuu2/code-animation-skill"
+  "source": "https://github.com/krisuuu2/code-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "animate-jxngrx",
@@ -1588,7 +1665,8 @@
   "engine": "manim",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jxngrx/animate-skills"
+  "source": "https://github.com/jxngrx/animate-skills",
+  "license": "unknown"
  },
  {
   "name": "animate",
@@ -1603,7 +1681,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jxngrx/animate-skills"
+  "source": "https://github.com/jxngrx/animate-skills",
+  "license": "unknown"
  },
  {
   "name": "cartoon-3d-short",
@@ -1626,7 +1705,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TegsCode/cartoon-3d-short"
+  "source": "https://github.com/TegsCode/cartoon-3d-short",
+  "license": "MIT"
  },
  {
   "name": "stick-figure",
@@ -1903,7 +1983,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NurMohammadDuari/lowpoly-shorts-skill"
+  "source": "https://github.com/NurMohammadDuari/lowpoly-shorts-skill",
+  "license": "CC"
  },
  {
   "name": "blender-film",
@@ -1926,7 +2007,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/manfye/blender-film-making"
+  "source": "https://github.com/manfye/blender-film-making",
+  "license": "MIT"
  },
  {
   "name": "blender-film-making",
@@ -1948,7 +2030,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/manfye/blender-film-making"
+  "source": "https://github.com/manfye/blender-film-making",
+  "license": "MIT"
  },
  {
   "name": "start-blender-film",
@@ -1969,7 +2052,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/manfye/blender-film-making"
+  "source": "https://github.com/manfye/blender-film-making",
+  "license": "MIT"
  },
  {
   "name": "cinematicanimation",
@@ -1992,7 +2076,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/aaksa/cinematicanimation"
+  "source": "https://github.com/aaksa/cinematicanimation",
+  "license": "MIT"
  },
  {
   "name": "beta-version-blox-studio",
@@ -2013,7 +2098,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/BetaVersionHQ/beta-version-blox-studio"
+  "source": "https://github.com/BetaVersionHQ/beta-version-blox-studio",
+  "license": "MIT"
  },
  {
   "name": "three-d-finishing",
@@ -2034,7 +2120,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-hands-contacts",
@@ -2052,7 +2139,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-lookdev",
@@ -2073,7 +2161,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-rigging",
@@ -2091,7 +2180,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-mise-en-scene",
@@ -2110,7 +2200,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-character-modeling",
@@ -2130,7 +2221,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-staging",
@@ -2151,7 +2243,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-face-modeling",
@@ -2171,7 +2264,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-motion-principles",
@@ -2189,7 +2283,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-modeling",
@@ -2209,7 +2304,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-quality-review",
@@ -2230,7 +2326,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "procedural-blender-animation",
@@ -2250,7 +2347,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "three-d-body-animation",
@@ -2268,7 +2366,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+  "license": "MIT"
  },
  {
   "name": "manga-style",
@@ -2289,7 +2388,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "asset-optimization",
@@ -2312,7 +2412,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "qa-review",
@@ -2335,7 +2436,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "export-pipeline",
@@ -2358,7 +2460,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-shooter",
@@ -2379,7 +2482,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "materials",
@@ -2401,7 +2505,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "hd-2d-style",
@@ -2423,7 +2528,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-director",
@@ -2446,7 +2552,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "hard-surface",
@@ -2466,7 +2573,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "indie-horror-aesthetics",
@@ -2486,7 +2594,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "frutiger-aero-style",
@@ -2507,7 +2616,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "cloth-sim",
@@ -2527,7 +2637,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "mascot-puppet-horror",
@@ -2550,7 +2661,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "unreal-export",
@@ -2571,7 +2683,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "pixel-art-style",
@@ -2593,7 +2706,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "physics-sim",
@@ -2613,7 +2727,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-racing-sports",
@@ -2634,7 +2749,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "visual-console-eras",
@@ -2656,7 +2772,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-stealth",
@@ -2677,7 +2794,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "painterly-style",
@@ -2698,7 +2816,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-open-world-sandbox",
@@ -2719,7 +2838,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "cosmic-eldritch-horror",
@@ -2740,7 +2860,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "retro-16bit-style",
@@ -2761,7 +2882,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "stop-motion-craft-style",
@@ -2781,7 +2903,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "fantasy-worlds",
@@ -2802,7 +2925,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-action-combat",
@@ -2823,7 +2947,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "godot-export",
@@ -2844,7 +2969,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "prop-artist",
@@ -2862,7 +2988,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "procedural-modeling",
@@ -2882,7 +3009,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "cartoon-style",
@@ -2904,7 +3032,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "camera-cinematography",
@@ -2925,7 +3054,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-rpg",
@@ -2946,7 +3076,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "scene-assembly",
@@ -2966,7 +3097,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "animation",
@@ -2987,7 +3119,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "dream-surreal-mood",
@@ -3008,7 +3141,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "anime-style",
@@ -3029,7 +3163,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "geometry-nodes",
@@ -3049,7 +3184,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "analog-found-footage-horror",
@@ -3072,7 +3208,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "vehicle-artist",
@@ -3092,7 +3229,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "cozy-wholesome-mood",
@@ -3113,7 +3251,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "biome-worlds",
@@ -3134,7 +3273,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "retro-8bit-style",
@@ -3155,7 +3295,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "vegetation-artist",
@@ -3175,7 +3316,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "psx-horror-style",
@@ -3197,7 +3339,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "stylized-style",
@@ -3218,7 +3361,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "dark-gritty-mood",
@@ -3239,7 +3383,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "body-horror-style",
@@ -3261,7 +3406,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-puzzle-platformer",
@@ -3282,7 +3428,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "lookdev",
@@ -3302,7 +3449,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-card-party-idle",
@@ -3324,7 +3472,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "creature-artist",
@@ -3344,7 +3493,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "compositing",
@@ -3365,7 +3515,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "horror-style",
@@ -3386,7 +3537,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "apocalypse-worlds",
@@ -3407,7 +3559,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "dream-weirdcore-style",
@@ -3428,7 +3581,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-soulslike",
@@ -3449,7 +3603,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "lowpoly-style",
@@ -3471,7 +3626,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "meshy-3d",
@@ -3491,7 +3647,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "archviz",
@@ -3511,7 +3668,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "hair-groom",
@@ -3531,7 +3689,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-survival",
@@ -3552,7 +3711,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "character-artist",
@@ -3574,7 +3734,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "neon-retrofuturism",
@@ -3595,7 +3756,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "noir-style",
@@ -3616,7 +3778,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "set-dressing",
@@ -3636,7 +3799,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "vector-style",
@@ -3657,7 +3821,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "historical-worlds",
@@ -3678,7 +3843,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "liminal-space-style",
@@ -3699,7 +3865,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "collision-proxy",
@@ -3719,7 +3886,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "brutalist-mood",
@@ -3740,7 +3908,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "rendering",
@@ -3761,7 +3930,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "lighting",
@@ -3781,7 +3951,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "hand-painted-style",
@@ -3802,7 +3973,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "unity-export",
@@ -3823,7 +3995,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "sci-fi-punk-worlds",
@@ -3844,7 +4017,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "isometric-style",
@@ -3865,7 +4039,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "rigging",
@@ -3887,7 +4062,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "chibi-style",
@@ -3908,7 +4084,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-metroidvania-roguelike",
@@ -3929,7 +4106,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "environment-artist",
@@ -3950,7 +4128,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "realistic-style",
@@ -3971,7 +4150,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-narrative-vn",
@@ -3993,7 +4173,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "folk-horror-style",
@@ -4015,7 +4196,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "voxel-style",
@@ -4036,7 +4218,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "comic-book-style",
@@ -4057,7 +4240,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "genre-strategy-sim",
@@ -4078,7 +4262,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "character-archetypes",
@@ -4099,7 +4284,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-modeler",
@@ -4120,7 +4306,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "lod-pipeline",
@@ -4140,7 +4327,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "minimalist-style",
@@ -4161,7 +4349,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "uv-workflow",
@@ -4184,7 +4373,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "retopology",
@@ -4207,7 +4397,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "sculpting",
@@ -4227,7 +4418,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "texture-workflow",
@@ -4249,7 +4441,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "vfx-fx",
@@ -4269,7 +4462,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/arjun988/blender-skills"
+  "source": "https://github.com/arjun988/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-camera-framing",
@@ -4291,7 +4485,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-retopology-uv",
@@ -4311,7 +4506,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-stylized-npr",
@@ -4333,7 +4529,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-asset-qa",
@@ -4354,7 +4551,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-export-pipelines",
@@ -4375,7 +4573,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-hardsurface-modeling",
@@ -4395,7 +4594,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-core",
@@ -4415,7 +4615,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-character-rigging",
@@ -4435,7 +4636,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-animation",
@@ -4455,7 +4657,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-pipeline-automation",
@@ -4475,7 +4678,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-clothing",
@@ -4495,7 +4699,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-facial-shapekeys",
@@ -4515,7 +4720,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-environment-kits",
@@ -4536,7 +4742,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-texture-baking",
@@ -4558,7 +4765,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-scene-setup",
@@ -4578,7 +4786,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-hair-grooming",
@@ -4598,7 +4807,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-video-editing",
@@ -4621,7 +4831,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-gaussian-splats",
@@ -4642,7 +4853,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-weather-fx",
@@ -4662,7 +4874,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-game-optimization",
@@ -4682,7 +4895,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-simulation",
@@ -4702,7 +4916,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-geometry-nodes",
@@ -4723,7 +4938,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-pbr-materials",
@@ -4744,7 +4960,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-sculpting",
@@ -4764,7 +4981,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-addon-development",
@@ -4785,7 +5003,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-rendering",
@@ -4806,7 +5025,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-lighting-lookdev",
@@ -4828,7 +5048,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "blender-compositing",
@@ -4849,7 +5070,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/EL4CTEO/blender-skills"
+  "source": "https://github.com/EL4CTEO/blender-skills",
+  "license": "MIT"
  },
  {
   "name": "threejs-errors-performance",
@@ -5284,7 +5506,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-license",
@@ -5299,7 +5522,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-maps",
@@ -5314,7 +5538,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-captions",
@@ -5330,7 +5555,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-best-practices",
@@ -5345,7 +5571,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-create",
@@ -5360,7 +5587,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-markup",
@@ -5375,7 +5603,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-multimedia",
@@ -5390,7 +5619,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-docs",
@@ -5405,7 +5635,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-render",
@@ -5421,7 +5652,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-upgrade",
@@ -5436,7 +5668,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-studio",
@@ -5452,7 +5685,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-saas",
@@ -5469,7 +5703,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "remotion-interactivity",
@@ -5484,7 +5719,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/remotion-dev/skills"
+  "source": "https://github.com/remotion-dev/skills",
+  "license": "unknown"
  },
  {
   "name": "explainer-default",
@@ -5504,7 +5740,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "explainer-engaging",
@@ -5525,7 +5762,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "explainer-high-energy",
@@ -5546,7 +5784,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "motion-broll",
@@ -5567,7 +5806,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "object-separation",
@@ -5585,7 +5825,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "sound-effects-barty",
@@ -5602,7 +5843,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "sound-effects",
@@ -5621,7 +5863,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/Barty-Bart/motion-graphics"
+  "source": "https://github.com/Barty-Bart/motion-graphics",
+  "license": "unknown"
  },
  {
   "name": "cinetic",
@@ -5637,7 +5880,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Leonxlnx/cinetic"
+  "source": "https://github.com/Leonxlnx/cinetic",
+  "license": "unknown"
  },
  {
   "name": "cinetic-studio",
@@ -5659,7 +5903,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Leonxlnx/cinetic"
+  "source": "https://github.com/Leonxlnx/cinetic",
+  "license": "unknown"
  },
  {
   "name": "onetake",
@@ -5677,7 +5922,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/feitangyuan/onetake"
+  "source": "https://github.com/feitangyuan/onetake",
+  "license": "unknown"
  },
  {
   "name": "motion-video-director",
@@ -5703,7 +5949,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/mattypark/Motion-graphics-skill"
+  "source": "https://github.com/mattypark/Motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "motioncraft",
@@ -5726,7 +5973,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/ahmdd4vd/MotionCraft"
+  "source": "https://github.com/ahmdd4vd/MotionCraft",
+  "license": "unknown"
  },
  {
   "name": "motion-design",
@@ -5831,7 +6079,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "cinematic-camera",
@@ -5847,7 +6096,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "motion-graphics-liamrjohnston",
@@ -5868,7 +6118,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "terminal-inserts",
@@ -5883,7 +6134,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "motion-graphics",
@@ -5904,7 +6156,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill",
+  "license": "unknown"
  },
  {
   "name": "remotion-motion-graphics",
@@ -5947,7 +6200,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Mort1d/motion-graphics-skills"
+  "source": "https://github.com/Mort1d/motion-graphics-skills",
+  "license": "unknown"
  },
  {
   "name": "motion-video",
@@ -5968,7 +6222,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/mos-ski/motion-video-skill"
+  "source": "https://github.com/mos-ski/motion-video-skill",
+  "license": "unknown"
  },
  {
   "name": "motion-graphic",
@@ -5991,7 +6246,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hculap/skill-motion-graphic"
+  "source": "https://github.com/hculap/skill-motion-graphic",
+  "license": "unknown"
  },
  {
   "name": "motion-studio",
@@ -6050,7 +6306,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/manoletre/explainer-video"
+  "source": "https://github.com/manoletre/explainer-video",
+  "license": "MIT"
  },
  {
   "name": "explainer-yaxin9luo",
@@ -6070,7 +6327,8 @@
   "engine": "manim",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Yaxin9Luo/explainer-skill"
+  "source": "https://github.com/Yaxin9Luo/explainer-skill",
+  "license": "MIT"
  },
  {
   "name": "motion-canvas",
@@ -6090,7 +6348,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/apoorvlathey/motion-canvas-skills"
+  "source": "https://github.com/apoorvlathey/motion-canvas-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-render",
@@ -6109,7 +6368,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/umiyosh/motion-render"
+  "source": "https://github.com/umiyosh/motion-render",
+  "license": "MIT"
  },
  {
   "name": "motion-render-rich",
@@ -6126,7 +6386,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/umiyosh/motion-render"
+  "source": "https://github.com/umiyosh/motion-render",
+  "license": "MIT"
  },
  {
   "name": "motion-explainer",
@@ -6153,7 +6414,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Marwanenoudouar10/motion-explainer"
+  "source": "https://github.com/Marwanenoudouar10/motion-explainer",
+  "license": "unknown"
  },
  {
   "name": "manim-animation",
@@ -6173,7 +6435,8 @@
    "manim"
   ],
   "cost": "local",
-  "source": "https://github.com/Mraj23/manim-skill"
+  "source": "https://github.com/Mraj23/manim-skill",
+  "license": "none found"
  },
  {
   "name": "manim-skill",
@@ -6197,7 +6460,8 @@
    "manim"
   ],
   "cost": "local",
-  "source": "https://github.com/Yusuke710/manim-skill"
+  "source": "https://github.com/Yusuke710/manim-skill",
+  "license": "MIT"
  },
  {
   "name": "video-course",
@@ -6256,7 +6520,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/blen-labs/explainer-video"
+  "source": "https://github.com/blen-labs/explainer-video",
+  "license": "MIT"
  },
  {
   "name": "hooks",
@@ -6275,7 +6540,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/opus-pro/reel-runbook"
+  "source": "https://github.com/opus-pro/reel-runbook",
+  "license": "MIT"
  },
  {
   "name": "topics",
@@ -6292,7 +6558,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/opus-pro/reel-runbook"
+  "source": "https://github.com/opus-pro/reel-runbook",
+  "license": "MIT"
  },
  {
   "name": "virality-ootto",
@@ -6328,7 +6595,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/rediumvex/viral-hooks-skill"
+  "source": "https://github.com/rediumvex/viral-hooks-skill",
+  "license": "MIT"
  },
  {
   "name": "viral-reel-playbook",
@@ -6347,7 +6615,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/s77sh/viral-reel-playbook"
+  "source": "https://github.com/s77sh/viral-reel-playbook",
+  "license": "MIT"
  },
  {
   "name": "viral-tiktok-content",
@@ -6366,7 +6635,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-hooks-vyralcontent",
@@ -6382,7 +6652,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-youtube-shorts",
@@ -6402,7 +6673,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-short-form",
@@ -6423,7 +6695,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-instagram-reels",
@@ -6440,7 +6713,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-short-form-ideas",
@@ -6457,7 +6731,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral-captions-and-ctas",
@@ -6474,7 +6749,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/vyralcontent/content-skills"
+  "source": "https://github.com/vyralcontent/content-skills",
+  "license": "MIT"
  },
  {
   "name": "viral",
@@ -6491,7 +6767,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tenfoldmarc/viral-skill"
+  "source": "https://github.com/tenfoldmarc/viral-skill",
+  "license": "none found"
  },
  {
   "name": "edit-style-clone",
@@ -6512,7 +6789,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/LucaXav/content-coach"
+  "source": "https://github.com/LucaXav/content-coach",
+  "license": "MIT"
  },
  {
   "name": "script-coach",
@@ -6531,7 +6809,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/LucaXav/content-coach"
+  "source": "https://github.com/LucaXav/content-coach",
+  "license": "MIT"
  },
  {
   "name": "content-coach",
@@ -6548,7 +6827,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/LucaXav/content-coach"
+  "source": "https://github.com/LucaXav/content-coach",
+  "license": "MIT"
  },
  {
   "name": "script-writer-muhammadalinazarov",
@@ -6626,7 +6906,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/raroque/boop-agent"
+  "source": "https://github.com/raroque/boop-agent",
+  "license": "MIT"
  },
  {
   "name": "competitor-report",
@@ -6643,7 +6924,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "content-team",
@@ -6660,7 +6942,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "content-ideas",
@@ -6677,7 +6960,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "ig-competitor-research",
@@ -6694,7 +6978,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "anti-slop-interview",
@@ -6710,7 +6995,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "offer-builder",
@@ -6728,7 +7014,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "script-writer-criscatalyst",
@@ -6745,7 +7032,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "outliers-criscatalyst",
@@ -6762,7 +7050,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "daily-threads",
@@ -6780,7 +7069,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "mindcraft",
@@ -6797,7 +7087,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "hemingway",
@@ -6814,7 +7105,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "video-breakdown-criscatalyst",
@@ -6831,7 +7123,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "transcribe-criscatalyst",
@@ -6848,7 +7141,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/criscatalyst/creator-skills"
+  "source": "https://github.com/criscatalyst/creator-skills",
+  "license": "MIT"
  },
  {
   "name": "virality",
@@ -6867,7 +7161,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Jakeschincariol/master-skills"
+  "source": "https://github.com/Jakeschincariol/master-skills",
+  "license": "MIT"
  },
  {
   "name": "edit",
@@ -6888,7 +7183,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Jakeschincariol/master-skills"
+  "source": "https://github.com/Jakeschincariol/master-skills",
+  "license": "MIT"
  },
  {
   "name": "build",
@@ -6907,7 +7203,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Jakeschincariol/master-skills"
+  "source": "https://github.com/Jakeschincariol/master-skills",
+  "license": "MIT"
  },
  {
   "name": "script-breakdown",
@@ -6924,7 +7221,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "audit-channel-risk",
@@ -6939,7 +7237,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "thumbnail-concepts",
@@ -6954,7 +7253,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "roast-channel",
@@ -6969,7 +7269,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "video-ideation",
@@ -6984,7 +7285,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "reverse-engineer-niche",
@@ -7000,7 +7302,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "niche-validator",
@@ -7015,7 +7318,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "title-formulas",
@@ -7030,7 +7334,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "creator-prospecting",
@@ -7047,7 +7352,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "tubelab-mcp",
@@ -7062,7 +7368,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "niche-watchlist",
@@ -7077,7 +7384,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "niche-finder",
@@ -7094,7 +7402,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "comment-mining",
@@ -7109,7 +7418,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "sponsor-prospecting",
@@ -7126,7 +7436,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "revenue-maxxing",
@@ -7143,7 +7454,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "reverse-engineer-channel",
@@ -7160,7 +7472,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "niche-bending",
@@ -7175,7 +7488,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "remarkable-ideas",
@@ -7190,7 +7504,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "trend-report",
@@ -7206,7 +7521,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+  "license": "MIT"
  },
  {
   "name": "meta-ad-spy",
@@ -7224,7 +7540,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "creator-teardown",
@@ -7241,7 +7558,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "viral-hooks-fetchproof",
@@ -7257,7 +7575,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "reddit-pain-points",
@@ -7274,7 +7593,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "link-in-bio",
@@ -7291,7 +7611,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "sponsor-discovery",
@@ -7308,7 +7629,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "youtube-transcript",
@@ -7325,7 +7647,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/fetchproof/skill"
+  "source": "https://github.com/fetchproof/skill",
+  "license": "MIT"
  },
  {
   "name": "studio-setup-scrollmark",
@@ -7340,7 +7663,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "repurpose-engine",
@@ -7355,7 +7679,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "brand-kit",
@@ -7373,7 +7698,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-looks",
@@ -7389,7 +7715,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-soundtrack",
@@ -7408,7 +7735,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "subject-compositing",
@@ -7426,7 +7754,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "video-formats",
@@ -7447,7 +7776,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-library-fx",
@@ -7463,7 +7793,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-captions",
@@ -7482,7 +7813,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "audio-acquisition",
@@ -7499,7 +7831,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "trend-radar",
@@ -7514,7 +7847,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "voice-matching",
@@ -7529,7 +7863,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-camera-directing",
@@ -7547,7 +7882,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-sfx-sparse",
@@ -7564,7 +7900,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-transitions",
@@ -7582,7 +7919,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-versions",
@@ -7599,7 +7937,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-plan-and-check",
@@ -7615,7 +7954,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "read-the-room",
@@ -7631,7 +7971,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-beat-sync",
@@ -7647,7 +7988,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "hook-anatomy",
@@ -7663,7 +8005,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "media-acquisition",
@@ -7680,7 +8023,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "editor-motion-graphics",
@@ -7701,7 +8045,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "edit-handoff",
@@ -7718,7 +8063,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "video-production",
@@ -7739,7 +8085,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "agent-interview",
@@ -7754,7 +8101,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "platform-fluency",
@@ -7769,7 +8117,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "content-autopsy",
@@ -7784,7 +8133,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/scrollmark/social-skills"
+  "source": "https://github.com/scrollmark/social-skills",
+  "license": "MIT"
  },
  {
   "name": "yt-brief",
@@ -7801,7 +8151,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy",
+  "license": "none found"
  },
  {
   "name": "yt-outline",
@@ -7816,7 +8167,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy",
+  "license": "none found"
  },
  {
   "name": "yt-packaging",
@@ -7831,7 +8183,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy",
+  "license": "none found"
  },
  {
   "name": "yt-research",
@@ -7846,7 +8199,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy",
+  "license": "none found"
  },
  {
   "name": "yt-ideation",
@@ -7863,7 +8217,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy",
+  "license": "none found"
  },
  {
   "name": "viral-breakdown",
@@ -7898,7 +8253,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/allangrds/influencer-skill"
+  "source": "https://github.com/allangrds/influencer-skill",
+  "license": "MIT"
  },
  {
   "name": "brand-setup",
@@ -7916,7 +8272,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/allangrds/influencer-skill"
+  "source": "https://github.com/allangrds/influencer-skill",
+  "license": "MIT"
  },
  {
   "name": "viral-clip-finder",
@@ -7933,7 +8290,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/phillipalcock/viral-clip-finder"
+  "source": "https://github.com/phillipalcock/viral-clip-finder",
+  "license": "MIT"
  },
  {
   "name": "walkie-voiceover",
@@ -7952,7 +8310,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "silent-product-demo",
@@ -7969,7 +8328,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "feature-video",
@@ -7986,7 +8346,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "creator-video",
@@ -8008,7 +8369,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "social-video-hooks",
@@ -8024,7 +8386,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "video-brand-system",
@@ -8042,7 +8405,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "narrated-product-film",
@@ -8060,7 +8424,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "brand-film",
@@ -8079,7 +8444,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "video-thumbnails",
@@ -8095,7 +8461,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "ui-component-clip",
@@ -8112,7 +8479,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "brand-grid-video",
@@ -8130,7 +8498,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "ui-tutorial-video",
@@ -8145,7 +8514,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/adamperlis/video-skills"
+  "source": "https://github.com/adamperlis/video-skills",
+  "license": "MIT"
  },
  {
   "name": "screenwriting-reimagine",
@@ -8285,7 +8655,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/salomonMuriel/media-production-skills"
+  "source": "https://github.com/salomonMuriel/media-production-skills",
+  "license": "unknown"
  },
  {
   "name": "scriptwriting",
@@ -8308,7 +8679,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/salomonMuriel/media-production-skills"
+  "source": "https://github.com/salomonMuriel/media-production-skills",
+  "license": "unknown"
  },
  {
   "name": "sound-design-salomonmuriel",
@@ -8327,7 +8699,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/salomonMuriel/media-production-skills"
+  "source": "https://github.com/salomonMuriel/media-production-skills",
+  "license": "unknown"
  },
  {
   "name": "video-director",
@@ -8351,7 +8724,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/salomonMuriel/media-production-skills"
+  "source": "https://github.com/salomonMuriel/media-production-skills",
+  "license": "unknown"
  },
  {
   "name": "voice-direction",
@@ -8375,7 +8749,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/salomonMuriel/media-production-skills"
+  "source": "https://github.com/salomonMuriel/media-production-skills",
+  "license": "unknown"
  },
  {
   "name": "narration",
@@ -8410,7 +8785,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/yingwang/inktofilm"
+  "source": "https://github.com/yingwang/inktofilm",
+  "license": "MIT"
  },
  {
   "name": "cinematic-film",
@@ -8434,7 +8810,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Sandeep-Presents/cinematic-skill"
+  "source": "https://github.com/Sandeep-Presents/cinematic-skill",
+  "license": "MIT"
  },
  {
   "name": "editor-reels",
@@ -8495,7 +8872,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/AhmadMkhlalati/what-if-arabic"
+  "source": "https://github.com/AhmadMkhlalati/what-if-arabic",
+  "license": "MIT"
  },
  {
   "name": "storyboard-chefy3x",
@@ -8514,7 +8892,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Chefy3x/storyboard-skill"
+  "source": "https://github.com/Chefy3x/storyboard-skill",
+  "license": "MIT"
  },
  {
   "name": "storyboard-samgutentag",
@@ -8533,7 +8912,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/samgutentag/storyboard-skill"
+  "source": "https://github.com/samgutentag/storyboard-skill",
+  "license": "MIT"
  },
  {
   "name": "storyboard",
@@ -8553,7 +8933,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/matt-j-penny/storyboard"
+  "source": "https://github.com/matt-j-penny/storyboard",
+  "license": "none found"
  },
  {
   "name": "directing-cinematic-storyboards",
@@ -8574,7 +8955,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hosnye/directing-cinematic-storyboards"
+  "source": "https://github.com/hosnye/directing-cinematic-storyboards",
+  "license": "none found"
  },
  {
   "name": "shot-list",
@@ -8592,7 +8974,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Benitoow/cinema-skills"
+  "source": "https://github.com/Benitoow/cinema-skills",
+  "license": "MIT"
  },
  {
   "name": "scene-breakdown",
@@ -8610,7 +8993,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Benitoow/cinema-skills"
+  "source": "https://github.com/Benitoow/cinema-skills",
+  "license": "MIT"
  },
  {
   "name": "color-script",
@@ -8629,7 +9013,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Benitoow/cinema-skills"
+  "source": "https://github.com/Benitoow/cinema-skills",
+  "license": "MIT"
  },
  {
   "name": "export-checklist",
@@ -8645,7 +9030,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Benitoow/cinema-skills"
+  "source": "https://github.com/Benitoow/cinema-skills",
+  "license": "MIT"
  },
  {
   "name": "cut-list",
@@ -8664,7 +9050,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Benitoow/cinema-skills"
+  "source": "https://github.com/Benitoow/cinema-skills",
+  "license": "MIT"
  },
  {
   "name": "cinematic-director",
@@ -8685,7 +9072,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/wuwangzhang1216/DirectorSKILL"
+  "source": "https://github.com/wuwangzhang1216/DirectorSKILL",
+  "license": "MIT"
  },
  {
   "name": "take",
@@ -8705,7 +9093,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/XucroYuri/take"
+  "source": "https://github.com/XucroYuri/take",
+  "license": "MIT"
  },
  {
   "name": "app-designer",
@@ -8721,7 +9110,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "postage-collage",
@@ -8740,7 +9130,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "slide-craft",
@@ -8757,7 +9148,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "dither-diorama",
@@ -8780,7 +9172,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "saas-promo",
@@ -8801,7 +9194,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "rossark-motion-skill",
@@ -8818,7 +9212,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "xray-scroll",
@@ -8839,7 +9234,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "frosted-figure",
@@ -8858,7 +9254,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "sketchbook-portfolio",
@@ -8878,7 +9275,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "pixel-showcase",
@@ -8894,7 +9292,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "typographic-sticker-ui",
@@ -8912,7 +9311,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "photoreal-spot",
@@ -8931,7 +9331,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "doc-shorts",
@@ -8953,7 +9354,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "anatomy",
@@ -8973,7 +9375,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "scientific-figure-making-ishaankalra2103",
@@ -8994,7 +9397,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "riso-rooms",
@@ -9013,7 +9417,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "colorfigures",
@@ -9032,7 +9437,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "dimensional-drawing",
@@ -9049,7 +9455,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "hand-drawn-canvas-animation",
@@ -9069,7 +9476,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "spider-verse-look",
@@ -9089,7 +9497,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "iso-sim-town",
@@ -9108,7 +9517,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "ink-abstraction",
@@ -9127,7 +9537,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "painted-anime-film",
@@ -9147,7 +9558,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "logo-intro",
@@ -9167,7 +9579,8 @@
   "engine": "after-effects",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "motionsites-web-builder",
@@ -9182,7 +9595,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "sports-ad",
@@ -9203,7 +9617,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "morning-debrief",
@@ -9218,7 +9633,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "fframes-fx",
@@ -9238,7 +9654,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "launch-promo",
@@ -9261,7 +9678,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "web-designer",
@@ -9283,7 +9701,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "pixel-rebuild",
@@ -9300,7 +9719,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "console-maker",
@@ -9323,7 +9743,8 @@
    "blender"
   ],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-prompts",
@@ -9344,7 +9765,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "kawaii-pink",
@@ -9363,7 +9785,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-reel",
@@ -9387,7 +9810,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "dimensional-drawing-motion",
@@ -9403,7 +9827,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "isometric-svg",
@@ -9423,7 +9848,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "ascii-tiles",
@@ -9443,7 +9869,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "3d-deep-explainer",
@@ -9464,7 +9891,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "hairline-create-ishaankalra2103",
@@ -9479,7 +9907,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "sketch-storyboarding",
@@ -9503,7 +9932,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "comic-cover",
@@ -9524,7 +9954,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-replica",
@@ -9546,7 +9977,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "signal-print",
@@ -9567,7 +9999,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "morph-tile-loop",
@@ -9584,7 +10017,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "dither-reveal",
@@ -9601,7 +10035,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/IshaanKalra2103/creative-skills"
+  "source": "https://github.com/IshaanKalra2103/creative-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-educator",
@@ -9630,7 +10065,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/zeative/motion-educator"
+  "source": "https://github.com/zeative/motion-educator",
+  "license": "MIT"
  },
  {
   "name": "product-launch-video-everyinc",
@@ -9651,7 +10087,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EveryInc/product-launch-video"
+  "source": "https://github.com/EveryInc/product-launch-video",
+  "license": "MIT"
  },
  {
   "name": "video-prompt-director",
@@ -9699,7 +10136,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Vincentwei1021/video-shotcraft"
+  "source": "https://github.com/Vincentwei1021/video-shotcraft",
+  "license": "unknown"
  },
  {
   "name": "video-shotcraft-louiseliu",
@@ -9718,7 +10156,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/louiseliu/hyperFrames-video-shotcraft"
+  "source": "https://github.com/louiseliu/hyperFrames-video-shotcraft",
+  "license": "unknown"
  },
  {
   "name": "business-motion-film-echris6",
@@ -9740,7 +10179,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/echris6/motion-video-kit"
+  "source": "https://github.com/echris6/motion-video-kit",
+  "license": "unknown"
  },
  {
   "name": "video-studio",
@@ -9764,7 +10204,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/BAKUGOS1/video-studio"
+  "source": "https://github.com/BAKUGOS1/video-studio",
+  "license": "MIT"
  },
  {
   "name": "kit-to-clip",
@@ -9786,7 +10227,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/JimmySadek/kit-to-clip"
+  "source": "https://github.com/JimmySadek/kit-to-clip",
+  "license": "Apache-2.0"
  },
  {
   "name": "painted-animation",
@@ -9806,7 +10248,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tuzhechen2005/opus-video-skills"
+  "source": "https://github.com/tuzhechen2005/opus-video-skills",
+  "license": "MIT"
  },
  {
   "name": "kinetic-reel",
@@ -9830,7 +10273,8 @@
   "engine": "three",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tuzhechen2005/opus-video-skills"
+  "source": "https://github.com/tuzhechen2005/opus-video-skills",
+  "license": "MIT"
  },
  {
   "name": "slack-demo-video",
@@ -9849,7 +10293,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jerelvelarde/demo-skills"
+  "source": "https://github.com/jerelvelarde/demo-skills",
+  "license": "MIT"
  },
  {
   "name": "launch-video",
@@ -9868,7 +10313,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jerelvelarde/demo-skills"
+  "source": "https://github.com/jerelvelarde/demo-skills",
+  "license": "MIT"
  },
  {
   "name": "ui-mockup-video",
@@ -9887,7 +10333,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jerelvelarde/demo-skills"
+  "source": "https://github.com/jerelvelarde/demo-skills",
+  "license": "MIT"
  },
  {
   "name": "agents",
@@ -9905,7 +10352,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "migration",
@@ -9923,7 +10371,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "onboarding",
@@ -9941,7 +10390,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "realtime",
@@ -9959,7 +10409,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "speech-engine",
@@ -9976,7 +10427,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "music",
@@ -9993,7 +10445,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "speech-to-text",
@@ -10011,7 +10464,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "voice-isolator",
@@ -10029,7 +10483,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "text-to-speech",
@@ -10046,7 +10501,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "voice-changer",
@@ -10063,7 +10519,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "dubbing",
@@ -10083,7 +10540,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "setup-api-key",
@@ -10100,7 +10558,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/skills"
+  "source": "https://github.com/elevenlabs/skills",
+  "license": "unknown"
  },
  {
   "name": "architect-troubleshoot-tool-errors",
@@ -10117,7 +10576,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-explain-test-runs",
@@ -10138,7 +10598,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-post-call-data",
@@ -10155,7 +10616,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-manage-procedures",
@@ -10173,7 +10635,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-create-client-tool",
@@ -10191,7 +10654,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-agent-memory",
@@ -10208,7 +10672,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "fix-agent-qa-ticket",
@@ -10224,7 +10689,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-branches-versions-merge",
@@ -10241,7 +10707,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-get-agent-ci-green",
@@ -10258,7 +10725,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-schedule-launch",
@@ -10277,7 +10745,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-turn-taking-latency",
@@ -10294,7 +10763,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-edit-existing-tool",
@@ -10312,7 +10782,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-edit-workflows",
@@ -10330,7 +10801,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-migrate-to-procedures",
@@ -10347,7 +10819,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-create-simulation-test",
@@ -10364,7 +10837,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-secure-for-production",
@@ -10383,7 +10857,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-update-config-safely",
@@ -10400,7 +10875,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-create-tool-test",
@@ -10417,7 +10893,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-edit-string-fields",
@@ -10435,7 +10912,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "agent-simplification",
@@ -10452,7 +10930,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-create-webhook-tool",
@@ -10470,7 +10949,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-mock-all-tools",
@@ -10487,7 +10967,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "code-tools",
@@ -10506,7 +10987,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-migrate-from-competitor",
@@ -10525,7 +11007,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-structured-procedures",
@@ -10542,7 +11025,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-generate-agent",
@@ -10559,7 +11043,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-review-live-calls",
@@ -10578,7 +11063,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "architect-explore-agent",
@@ -10595,7 +11081,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "creative-studio",
@@ -10614,7 +11101,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "agents-platform",
@@ -10631,7 +11119,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/elevenlabs/plugin"
+  "source": "https://github.com/elevenlabs/plugin",
+  "license": "none found"
  },
  {
   "name": "speech-to-text-noizai",
@@ -10648,7 +11137,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "text-to-music",
@@ -10664,7 +11154,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "template-skill",
@@ -10679,7 +11170,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "sound-fx",
@@ -10697,7 +11189,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "characteristic-voice",
@@ -10713,7 +11206,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "video-translation",
@@ -10728,7 +11222,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "music-video",
@@ -10747,7 +11242,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "daily-news-caster",
@@ -10765,7 +11261,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "chat-with-anyone",
@@ -10780,7 +11277,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "tts",
@@ -10796,7 +11294,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/NoizAI/skills"
+  "source": "https://github.com/NoizAI/skills",
+  "license": "none found"
  },
  {
   "name": "create-audio",
@@ -10811,7 +11310,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/imehr/create-audio-skill"
+  "source": "https://github.com/imehr/create-audio-skill",
+  "license": "none found"
  },
  {
   "name": "tts-captjt",
@@ -10830,7 +11330,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/captjt/skill-tts"
+  "source": "https://github.com/captjt/skill-tts",
+  "license": "MIT"
  },
  {
   "name": "elevenlabs",
@@ -10849,7 +11350,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/0-to-1-Labs/elevenlabs"
+  "source": "https://github.com/0-to-1-Labs/elevenlabs",
+  "license": "MIT"
  },
  {
   "name": "narrate",
@@ -10904,7 +11406,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jesalshaji/remotion-voice-video-skill"
+  "source": "https://github.com/jesalshaji/remotion-voice-video-skill",
+  "license": "MIT"
  },
  {
   "name": "video-engine",
@@ -10928,7 +11431,8 @@
    "ELEVENLABS_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/ninjasweb/video-engine-skill"
+  "source": "https://github.com/ninjasweb/video-engine-skill",
+  "license": "MIT"
  },
  {
   "name": "cinetic-jdjf39",
@@ -10951,7 +11455,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jdjf39/video-creator-skills"
+  "source": "https://github.com/jdjf39/video-creator-skills",
+  "license": "MIT"
  },
  {
   "name": "motion-director-jdjf39",
@@ -10974,7 +11479,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jdjf39/video-creator-skills"
+  "source": "https://github.com/jdjf39/video-creator-skills",
+  "license": "MIT"
  },
  {
   "name": "reel-editor-jdjf39",
@@ -10996,7 +11502,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jdjf39/video-creator-skills"
+  "source": "https://github.com/jdjf39/video-creator-skills",
+  "license": "MIT"
  },
  {
   "name": "motionmaxxing",
@@ -11020,7 +11527,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jdjf39/video-creator-skills"
+  "source": "https://github.com/jdjf39/video-creator-skills",
+  "license": "MIT"
  },
  {
   "name": "watch-video",
@@ -11037,7 +11545,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/jdjf39/video-creator-skills"
+  "source": "https://github.com/jdjf39/video-creator-skills",
+  "license": "MIT"
  },
  {
   "name": "fireship-style-short",
@@ -11059,7 +11568,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "split-animated-short",
@@ -11078,7 +11588,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "fireship-style-edit",
@@ -11101,7 +11612,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "longform-animated-talking-head",
@@ -11122,7 +11634,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "split-animated-talking-head",
@@ -11144,7 +11657,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "reverse-engineer-kevinbadi",
@@ -11160,7 +11674,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kevinbadi/open-edits"
+  "source": "https://github.com/kevinbadi/open-edits",
+  "license": "MIT"
  },
  {
   "name": "long-form",
@@ -11391,7 +11906,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Jacobmedford/reel-machine"
+  "source": "https://github.com/Jacobmedford/reel-machine",
+  "license": "MIT"
  },
  {
   "name": "make-video",
@@ -11513,7 +12029,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/sunithvs/video-agent-skill"
+  "source": "https://github.com/sunithvs/video-agent-skill",
+  "license": "unknown"
  },
  {
   "name": "youtube-editor",
@@ -11535,7 +12052,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/sunithvs/video-agent-skill"
+  "source": "https://github.com/sunithvs/video-agent-skill",
+  "license": "unknown"
  },
  {
   "name": "analyze-video-editing",
@@ -11551,7 +12069,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gitethanwoo/video-editing"
+  "source": "https://github.com/gitethanwoo/video-editing",
+  "license": "unknown"
  },
  {
   "name": "find-broll",
@@ -11573,7 +12092,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gitethanwoo/video-editing"
+  "source": "https://github.com/gitethanwoo/video-editing",
+  "license": "unknown"
  },
  {
   "name": "make-product-video",
@@ -11592,7 +12112,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gitethanwoo/video-editing"
+  "source": "https://github.com/gitethanwoo/video-editing",
+  "license": "unknown"
  },
  {
   "name": "record-agent-browser-demo",
@@ -11608,7 +12129,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gitethanwoo/video-editing"
+  "source": "https://github.com/gitethanwoo/video-editing",
+  "license": "unknown"
  },
  {
   "name": "video-editing",
@@ -11629,7 +12151,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/gitethanwoo/video-editing"
+  "source": "https://github.com/gitethanwoo/video-editing",
+  "license": "unknown"
  },
  {
   "name": "audio-edit",
@@ -11648,7 +12171,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "captions",
@@ -11665,7 +12189,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "color-grade",
@@ -11683,7 +12208,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "cutting-rhythm",
@@ -11698,7 +12224,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "editor",
@@ -11720,7 +12247,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "edl-edit",
@@ -11737,7 +12265,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "filler-removal",
@@ -11756,7 +12285,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "reframe-social",
@@ -11771,7 +12301,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "remotion-graphics",
@@ -11794,7 +12325,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "video-overlay",
@@ -11812,7 +12344,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "video-transitions",
@@ -11830,7 +12363,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/agamm/video-agent"
+  "source": "https://github.com/agamm/video-agent",
+  "license": "unknown"
  },
  {
   "name": "editwithme",
@@ -11849,7 +12383,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tanwithme/editwithme"
+  "source": "https://github.com/tanwithme/editwithme",
+  "license": "unknown"
  },
  {
   "name": "editable-export",
@@ -11868,7 +12403,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "media-picker",
@@ -11887,7 +12423,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "sound-design",
@@ -11909,7 +12446,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "talking-head-cut",
@@ -11928,7 +12466,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "transcribe",
@@ -11945,7 +12484,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "video-breakdown",
@@ -11963,7 +12503,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "video-check",
@@ -11983,7 +12524,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/EditAtlas/skills"
+  "source": "https://github.com/EditAtlas/skills",
+  "license": "unknown"
  },
  {
   "name": "vaibhav-video-editor",
@@ -12004,7 +12546,8 @@
   "engine": "hyperframes",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/V413havai/vaibhav-video-editor"
+  "source": "https://github.com/V413havai/vaibhav-video-editor",
+  "license": "unknown"
  },
  {
   "name": "video-edit-tenfoldmarc",
@@ -12025,7 +12568,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tenfoldmarc/video-edit-skill"
+  "source": "https://github.com/tenfoldmarc/video-edit-skill",
+  "license": "unknown"
  },
  {
   "name": "video-editor-yours2grab",
@@ -12044,7 +12588,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/yours2grab/video-editor"
+  "source": "https://github.com/yours2grab/video-editor",
+  "license": "unknown"
  },
  {
   "name": "video-editing-agenticluke",
@@ -12082,7 +12627,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/bianbianzhu/procedural-sfx"
+  "source": "https://github.com/bianbianzhu/procedural-sfx",
+  "license": "unknown"
  },
  {
   "name": "add-zooms",
@@ -12440,7 +12986,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/aedev-tools/adobe-agent-skills"
+  "source": "https://github.com/aedev-tools/adobe-agent-skills",
+  "license": "Apache-2.0"
  },
  {
   "name": "premiere-bridge",
@@ -12475,7 +13022,8 @@
    "premiere"
   ],
   "cost": "local",
-  "source": "https://github.com/zahediamrei/prmcp"
+  "source": "https://github.com/zahediamrei/prmcp",
+  "license": "MIT"
  },
  {
   "name": "run-ae-motion",
@@ -12492,7 +13040,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/dha-aa/ae-motion"
+  "source": "https://github.com/dha-aa/ae-motion",
+  "license": "MIT"
  },
  {
   "name": "premiere-sfx-design",
@@ -12556,7 +13105,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/epol1/cc-mcp-public"
+  "source": "https://github.com/epol1/cc-mcp-public",
+  "license": "none found"
  },
  {
   "name": "pr-cut",
@@ -12577,7 +13127,8 @@
    "premiere"
   ],
   "cost": "local",
-  "source": "https://github.com/epol1/cc-mcp-public"
+  "source": "https://github.com/epol1/cc-mcp-public",
+  "license": "none found"
  },
  {
   "name": "ae-explainer-engaging",
@@ -12600,7 +13151,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-explainer-high-energy",
@@ -12623,7 +13175,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-motion-broll",
@@ -12644,7 +13197,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-motion-core",
@@ -12663,7 +13217,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-object-separation",
@@ -12682,7 +13237,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-explainer-default",
@@ -12703,7 +13259,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-remotion-bridge",
@@ -12720,7 +13277,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-broadcast-graphics",
@@ -12737,7 +13295,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "ae-sound-effects",
@@ -12755,7 +13314,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+  "source": "https://github.com/pouulll/after-effects-mcp-extended",
+  "license": "MIT"
  },
  {
   "name": "automating-after-effects-from-code",
@@ -12777,7 +13337,8 @@
    "after_effects"
   ],
   "cost": "local",
-  "source": "https://github.com/prvctice/after-effects-agent-skill"
+  "source": "https://github.com/prvctice/after-effects-agent-skill",
+  "license": "MIT"
  },
  {
   "name": "openedit-creative",
@@ -12799,7 +13360,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-editing",
@@ -12818,7 +13380,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-motion-design",
@@ -12839,7 +13402,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-premiere-computer-use",
@@ -12858,7 +13422,8 @@
    "premiere"
   ],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-resolve-computer-use",
@@ -12877,7 +13442,8 @@
    "resolve"
   ],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-review",
@@ -12894,7 +13460,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-rhythm",
@@ -12910,7 +13477,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-shorts",
@@ -12929,7 +13497,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-shots",
@@ -12946,7 +13515,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "openedit-stock-media",
@@ -12965,7 +13535,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/Davdadev/Openedit"
+  "source": "https://github.com/Davdadev/Openedit",
+  "license": "unknown"
  },
  {
   "name": "editor-makemyclip",
@@ -12984,7 +13555,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/MakeMyClip/editor"
+  "source": "https://github.com/MakeMyClip/editor",
+  "license": "unknown"
  },
  {
   "name": "tubeai-mcp",
@@ -13001,7 +13573,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tubeai-app/tubeai-skills"
+  "source": "https://github.com/tubeai-app/tubeai-skills",
+  "license": "unknown"
  },
  {
   "name": "tubeai-video",
@@ -13020,7 +13593,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/tubeai-app/tubeai-skills"
+  "source": "https://github.com/tubeai-app/tubeai-skills",
+  "license": "unknown"
  },
  {
   "name": "ffmpeg-skill",
@@ -13037,7 +13611,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kajisho5/ffmpeg-skill"
+  "source": "https://github.com/kajisho5/ffmpeg-skill",
+  "license": "unknown"
  },
  {
   "name": "video-editing-skill",
@@ -13054,7 +13629,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/kajisho5/video-editing-skill"
+  "source": "https://github.com/kajisho5/video-editing-skill",
+  "license": "unknown"
  },
  {
   "name": "ffmpeg-usage",
@@ -13075,7 +13651,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/muhammaddadu/ffmpeg-skill"
+  "source": "https://github.com/muhammaddadu/ffmpeg-skill",
+  "license": "unknown"
  },
  {
   "name": "ffmpeg-dabrlin",
@@ -13092,7 +13669,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/DabRlin/ffmpeg-skills"
+  "source": "https://github.com/DabRlin/ffmpeg-skills",
+  "license": "unknown"
  },
  {
   "name": "ffmpeg",
@@ -13108,7 +13686,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/DabRlin/ffmpeg-skills"
+  "source": "https://github.com/DabRlin/ffmpeg-skills",
+  "license": "unknown"
  },
  {
   "name": "ffmpeg-n0an",
@@ -13125,7 +13704,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/n0an/ffmpeg-skill"
+  "source": "https://github.com/n0an/ffmpeg-skill",
+  "license": "unknown"
  },
  {
   "name": "ecc:video-editing",
@@ -13146,7 +13726,8 @@
   "engine": "remotion",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/affaan-m/ECC"
+  "source": "https://github.com/affaan-m/ECC",
+  "license": "unknown"
  },
  {
   "name": "veast",
@@ -13161,7 +13742,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hajoeun/skills"
+  "source": "https://github.com/hajoeun/skills",
+  "license": "unknown"
  },
  {
   "name": "video-debug",
@@ -13177,7 +13759,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hajoeun/skills"
+  "source": "https://github.com/hajoeun/skills",
+  "license": "unknown"
  },
  {
   "name": "video-editor",
@@ -13194,7 +13777,8 @@
   "engine": "",
   "requires": [],
   "cost": "local",
-  "source": "https://github.com/hajoeun/skills"
+  "source": "https://github.com/hajoeun/skills",
+  "license": "unknown"
  },
  {
   "name": "fal-recipes",
@@ -13829,7 +14413,8 @@
    "HEYGEN_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/heygen-com/skills"
+  "source": "https://github.com/heygen-com/skills",
+  "license": "unknown"
  },
  {
   "name": "heygen-translate",
@@ -13851,7 +14436,8 @@
    "HEYGEN_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/heygen-com/skills"
+  "source": "https://github.com/heygen-com/skills",
+  "license": "unknown"
  },
  {
   "name": "heygen-video",
@@ -13874,7 +14460,8 @@
    "HEYGEN_API_KEY"
   ],
   "cost": "paid service",
-  "source": "https://github.com/heygen-com/skills"
+  "source": "https://github.com/heygen-com/skills",
+  "license": "unknown"
  },
  {
   "name": "quickdesign",

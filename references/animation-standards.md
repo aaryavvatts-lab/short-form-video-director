@@ -18,3 +18,5 @@
 | Educational explainer | Diagram first, label second, one idea per scene | Reveal in the order it is explained; highlight what is being said | Zoom to detail and back to the whole | SVG diagrams, manim for equations |
 | Faceless story | Recurring subject or silhouette, consistent world, mood per act | Restrained, builds with tension | Slow push, rack of layers, light shifts with the story | Layered illustration |
 | Documentary, mixed media | Licensed or own material with recorded origin | Cut-out moves, paper texture, map routes | Ken Burns with purpose | HyperFrames |
+
+Text must be inside the frame at its largest animated size; open frames from every scene and look for cut letters, which no automatic check finds.

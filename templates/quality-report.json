@@ -1,10 +1,13 @@
 {
  "reviewed_sha256": "",
+ "reviewer": "",
  "checks": [
   {
    "name": "",
-   "result": "not run",
-   "evidence": ""
+   "result": "unverified",
+   "finding": "",
+   "frames": [],
+   "times": []
   }
  ],
  "defects": []

@@ -1,6 +1,16 @@
-# Export contract
-1080x1920, square pixels, H.264 yuv420p, AAC 48 kHz, 30 or 60 fps, length within 0.5s for both streams, faststart, -16 to -12 LUFS, true peak at or under -1 dB, no silence over 4s, no black over 0.5s, no frozen picture over 2.5s.
+# Export
+`scripts/finalize_export.py <project>` renders from the project's settings: edit, mix and captions.
 
-`finalize_export.py master.mp4 13-final/final.mp4 --seconds N [--fps 60]` enforces it and keeps the old file if the new one fails. Keep the lower and right edges clear for platform buttons.
+| resolution | pixels |
+|---|---|
+| 1080p (default) | 1080x1920 |
+| 1440p | 1440x2560 |
+| 4k | 2160x3840 |
 
-For an intentional still passage: `project.py allow-freeze <project> --reason "..."`, then pass `--allow-freeze` to the export.
+Frame rate 24, 30 or 60. H.264 high, yuv420p, BT.709, AAC 48 kHz, faststart. The old file is replaced only when every check passes.
+
+4K means 4K all the way: render the animation at 2160x3840. A smaller source is refused unless the owner accepts `set <project> allow_upscale=yes`, and then `export-info.json` says `"native": false`; never call that native. Nothing is stretched or padded.
+
+An intentional still passage: `project.py allow-freeze <project> --reason "..."`.
+
+Platforms (third-party guides, checked 2026-12; not confirmed from official help pages): 1080x1920 H.264/AAC at 30 fps uploads everywhere. YouTube Shorts may scale anything larger down to 1080p, so also keep a 1080p copy of a 4K video when posting there. Limits on length and file size change; check before publishing. Keep text clear of the lower and right edges.

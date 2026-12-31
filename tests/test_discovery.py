@@ -38,7 +38,7 @@ class Discovery(unittest.TestCase):
 
 
 class Dependencies(unittest.TestCase):
-    ENTRY = {"name": "x", "requires": ["node", "blender"]}
+    ENTRY = {"name": "x", "requires": ["node", "blender"]}  # both must be present
 
     def test_missing_and_present(self):
         self.assertEqual(lib.status(self.ENTRY, {"x"}, ENV)[0], "unavailable")

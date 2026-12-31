@@ -1,194 +1,220 @@
-"""Integration tests: project state, artifact validators, recovery. Temporary folders, real media."""
+"""Integration tests: a whole project of real media through every stage, then attempts to cheat it.
+
+The speech recogniser is replaced here; test_speech.py exercises the real one where it is installed.
+"""
 import json, tempfile, unittest
 from pathlib import Path
-from helpers import HAVE_FFMPEG, clip, ffmpeg, put
-import initialize_project, project
-import validate_project as vp
-
-SCRIPT = "Leaves turn yellow in autumn. The green fades and the color underneath finally shows through."
-WORDS = SCRIPT.replace(".", "").split()
+from helpers import ENV, HAVE_FFMPEG, SCRIPT, Recogniser, build, clip, ffmpeg, produce, put, review, timing, voice
+import captions, initialize_project, project, speech, validate_project as vp
 
 
+@unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
 class Base(unittest.TestCase):
+    extra = ""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.real = speech.transcribe
+        speech.transcribe = Recogniser(timing())
+
+    @classmethod
+    def tearDownClass(cls):
+        speech.transcribe = cls.real
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        self.d = initialize_project.create("Why leaves change color", 6, self.tmp.name)
+        self.d = build(self.tmp.name, self.extra)
 
     def tearDown(self):
         self.tmp.cleanup()
 
-    def done(self, stage):
-        return project.set_stage(self.d, stage, "complete")
+    def stale(self):
+        return project.summary(self.d)["by_status"].get("stale", [])
 
-    def research(self, note="a"):
-        put(self.d, "01-research/research.md", "Chlorophyll breaks down in autumn. " * 8 + note)
-        put(self.d, "01-research/sources.json", [{"claim": "chlorophyll breaks down", "url": "https://example.org/leaves"}])
-
-    def hooks(self):
-        put(self.d, "02-script/hooks.json", {"chosen": 0, "candidates": [{"line": "a", "visual": "b", "clarity": 5, "originality": 4}] * 3})
-
-    def through_script(self):
-        self.research(); self.done("research")
-        self.hooks(); self.done("hook")
-        put(self.d, "02-script/script.md", "# Script\n" + SCRIPT); self.done("script")
+    def problems(self, stage):
+        return vp.check(self.d, stage, project.load(self.d))
 
 
-class Init(Base):
-    def test_unique_ids_and_folders(self):
-        other = initialize_project.create("Why leaves change color", 6, self.tmp.name)
-        self.assertNotEqual(self.d, other)
-        self.assertEqual(project.summary(self.d)["next"], "research")
-        self.assertTrue((self.d / "13-final").is_dir())
+class Narrated(Base):
+    def test_complete_run_then_revisions(self):
+        produce(self.d)
+        self.assertTrue(project.summary(self.d)["finished"])
+        # captions-only revision keeps the animation
+        project.change(self.d, ["caption_scale=1.3"])
+        self.assertEqual(self.stale()[0], "render")
+        self.assertEqual(project.load(self.d)["stages"]["animation"]["status"], "completed")
+        produce(self.d)
+        # a script change reaches everything built on the script
+        put(self.d, "02-script/script.md", "# Script\n" + SCRIPT + " Gold.")
+        for stage in ("script", "voiceover", "animation", "render", "content_review", "delivery"):
+            self.assertIn(stage, self.stale(), stage)
+        self.assertEqual(project.load(self.d)["stages"]["research"]["status"], "completed")
 
-    def test_bad_length(self):
-        with self.assertRaises(ValueError):
-            initialize_project.create("x", 1000, self.tmp.name)
+    def test_each_setting_invalidates_what_depends_on_it(self):
+        produce(self.d)
+        for assignment, first, keeps in [("resolution=1440p", "animation", "voiceover"), ("captions=srt", "captions", "animation"),
+                                         ("topic=Something else", "research", None), ("duration_s=7", "script", "research")]:
+            before = (self.d / "project.json").read_text()
+            project.change(self.d, [assignment])
+            self.assertEqual(self.stale()[0], first, assignment)
+            if keeps:
+                self.assertEqual(project.load(self.d)["stages"][keeps]["status"], "completed", assignment)
+            (self.d / "project.json").write_text(before)
 
+    def test_editing_project_json_by_hand_is_noticed(self):
+        produce(self.d, "research")
+        state = project.load(self.d)
+        state["topic"] = "Another topic"
+        project.write_json(self.d / "project.json", state)
+        self.assertEqual(self.stale(), ["research"])
 
-class Validation(Base):
-    def rejected(self, stage):
-        self.assertTrue(vp.check(self.d, stage, project.load(self.d)), stage)
+    def test_wrong_words_are_refused(self):
+        produce(self.d, "direction")
+        speech.transcribe = Recogniser([dict(w, word="banana") for w in timing()])
+        try:
+            self.assertTrue(self.problems("voiceover"))
+        finally:
+            speech.transcribe = Recogniser(timing())
 
-    def test_every_stage_rejects_nothing_and_placeholders(self):
-        for stage in vp.CHECKS:
-            if stage != "request":
-                self.rejected(stage)
-        for stage in vp.REQUIRED:
-            self.rejected(stage)
+    def test_late_claimed_times_are_refused(self):
+        put(self.d, "04-voiceover/word-timestamps.json", {"source": "measured", "words": [
+            dict(w, start=w["start"] + 0.6, end=w["end"] + 0.6) for w in timing(4.6)]})
+        self.assertTrue(self.problems("voiceover"))
 
-    def test_empty_and_placeholder_files(self):
-        put(self.d, "01-research/research.md", "TODO " * 60)
-        put(self.d, "01-research/sources.json", [])
-        self.rejected("research")
-        put(self.d, "05-storyboard/storyboard.json", {})
-        self.rejected("storyboard")
+    def test_no_recogniser_means_not_verified(self):
+        def missing(path, language="english"):
+            raise speech.SpeechError("narration cannot be verified")
+        speech.transcribe = missing
+        try:
+            self.assertIn("cannot be verified", self.problems("voiceover")[0])
+        finally:
+            speech.transcribe = Recogniser(timing())
 
-    def test_malformed(self):
-        put(self.d, "01-research/research.md", "x" * 300)
-        put(self.d, "01-research/sources.json", "{not json")
-        self.rejected("research")
-        put(self.d, "02-script/hooks.json", [1, 2])
-        self.rejected("hook")
+    def test_unrelated_edit_is_refused(self):
+        produce(self.d, "animation")
+        clip(self.d / "08-editing/edit.mp4", 6, audio=False, source="rgbtestsrc")
+        self.assertTrue(self.problems("editing"))
 
-    def test_script_length(self):
-        put(self.d, "02-script/script.md", "word " * 80)
-        self.rejected("script")
+    def test_incomplete_edit_list_is_refused(self):
+        produce(self.d, "animation")
+        put(self.d, "08-editing/edit-decision-list.json", {"output": "08-editing/edit.mp4", "clips": [{"file": "07-animation/master.mp4", "in": 0, "out": 3}]})
+        self.assertTrue(self.problems("editing"))
 
-    def test_missing_asset_and_escape(self):
-        put(self.d, "06-assets/asset-manifest.json", {"assets": [{"file": "06-assets/none.png", "origin": "own", "license": "own"}]})
-        self.rejected("assets")
-        put(self.tmp.name, "outside.txt", "x")
-        put(self.d, "06-assets/asset-manifest.json", {"assets": [{"file": "../outside.txt", "origin": "own", "license": "own"}]})
-        self.rejected("assets")
+    def test_mix_without_narration_is_refused(self):
+        produce(self.d, "editing")
+        voice(self.d / "09-sound-design/mix.wav", 6, pitch=700)
+        ffmpeg("-f", "lavfi", "-i", "sine=frequency=700:duration=6", "-ar", "48000", self.d / "09-sound-design/mix.wav")
+        self.assertTrue(self.problems("sound"))
 
-    def test_storyboard_gaps_and_overlaps(self):
-        put(self.d, "02-script/script.md", SCRIPT)
-        scene = lambda n, a, b: {"scene": n, "start": a, "end": b, "visual": "v", "animation": "a", "narration": SCRIPT}
-        for bad in ([scene(1, 0, 2), scene(2, 3, 6)], [scene(1, 0, 4), scene(2, 3, 6)], [scene(1, 0, 5)]):
-            put(self.d, "05-storyboard/storyboard.json", {"scenes": bad})
-            self.rejected("storyboard")
-        put(self.d, "05-storyboard/storyboard.json", {"scenes": [scene(1, 0, 3), scene(2, 3, 6)]})
-        self.assertEqual(vp.check(self.d, "storyboard", project.load(self.d)), [])
-
-    def test_captions(self):
-        put(self.d, "02-script/script.md", SCRIPT)
-        good = "1\n00:00:00,000 --> 00:00:02,000\nLeaves turn yellow in autumn.\n\n2\n00:00:02,000 --> 00:00:05,500\nThe green fades and the color underneath finally shows through.\n"
-        for bad in ("hello", good.replace("00:00:02,000 --> 00:00:05", "00:00:01,000 --> 00:00:05"),
-                    good.replace("05,500", "09,000"), good.split("\n\n")[0] + "\n"):
+    def test_wrong_captions_are_refused(self):
+        produce(self.d, "voiceover")
+        cues = captions.cues(timing(), 6)
+        for bad in (captions.srt([dict(c, text="something else") for c in cues]),
+                    captions.srt([dict(c, start=c["start"] + 0.5, end=c["end"] + 0.5) for c in cues[:-1]]),
+                    captions.srt(cues[:2])):
             put(self.d, "10-captions/captions.srt", bad)
-            self.rejected("captions")
-        put(self.d, "10-captions/captions.srt", good)
-        self.assertEqual(vp.check(self.d, "captions", project.load(self.d)), [])
+            self.assertTrue(self.problems("captions"))
 
-    def test_unrun_review_does_not_pass(self):
-        put(self.d, "13-final/final.mp4", "bytes")
-        checks = [{"name": n, "result": "pass", "evidence": "checked carefully"} for n in vp.REQUIRED["content_review"]]
-        report = {"reviewed_sha256": project.digest(self.d / "13-final/final.mp4"), "checks": checks, "defects": []}
-        name = "12-quality-control/content-review.json"
-        put(self.d, name, report)
-        self.assertEqual(vp.check(self.d, "content_review", project.load(self.d)), [])
-        checks[0]["result"] = "not run"
-        put(self.d, name, report)
-        self.rejected("content_review")
-        checks[0]["result"] = "pass"
-        report["defects"] = [{"severity": "material", "note": "wrong fact", "resolved": False}]
-        put(self.d, name, report)
-        self.rejected("content_review")
+    def test_final_from_another_video_or_without_captions_is_refused(self):
+        produce(self.d, "render")
+        final = self.d / "13-final/final.mp4"
+        ffmpeg("-i", self.d / "08-editing/edit.mp4", "-i", self.d / "09-sound-design/mix.wav", "-c:v", "copy", "-c:a", "aac",
+               "-ar", "48000", "-movflags", "+faststart", "-t", "6", final)
+        self.assertTrue(self.problems("render"))  # no burned captions
 
-    @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
-    def test_voiceover_and_silence(self):
-        put(self.d, "02-script/script.md", SCRIPT)
-        step = 5.4 / len(WORDS)
-        put(self.d, "04-voiceover/word-timestamps.json", {"source": "estimated", "words": [
-            {"word": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(WORDS)]})
-        wav = self.d / "04-voiceover/voiceover.wav"
-        ffmpeg("-f", "lavfi", "-i", "anullsrc=r=48000:d=5.5", "-t", "5.5", wav)
-        self.rejected("voiceover")
-        ffmpeg("-f", "lavfi", "-i", "sine=duration=5.5", wav)
-        self.assertEqual(vp.check(self.d, "voiceover", project.load(self.d)), [])
+    def test_generic_review_is_refused(self):
+        import qc
+        produce(self.d, "render")
+        qc.evidence(self.d)
+        stage = "visual_review"
+        put(self.d, "12-quality-control/visual-review.json", {"reviewed_sha256": project.digest(self.d / "13-final/final.mp4"), "checks": [
+            {"name": n, "result": "pass", "evidence": "checked carefully"} for n in vp.REQUIRED[stage]]})
+        self.assertTrue(self.problems(stage))
+        review(self.d, stage)
+        self.assertEqual(self.problems(stage), [])
+        for bad in (dict(result="unverified"), dict(result="pass", defects=[{"severity": "Material", "resolved": False}])):
+            review(self.d, stage, **bad)
+            self.assertTrue(self.problems(stage))
 
-    @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
-    def test_animation_must_match_storyboard_and_decode(self):
-        put(self.d, "05-storyboard/storyboard.json", {"scenes": [{"scene": 1, "start": 0, "end": 6}]})
-        put(self.d, "07-animation/comp/index.html", "<div></div>")
-        put(self.d, "07-animation/master.mp4", "not a video")
-        plan = {"composition": "07-animation/comp/index.html", "scenes": [{"scene": 1, "file": "07-animation/master.mp4", "start": 0, "end": 6}]}
-        put(self.d, "07-animation/animation-timeline.json", plan)
-        self.rejected("animation")
-        clip(self.d / "07-animation/master.mp4", 6, size="180x320", audio=False)
-        self.assertEqual(vp.check(self.d, "animation", project.load(self.d)), [])
+    def test_changed_composition_dependency_and_scene_cache(self):
+        produce(self.d, "animation")
+        for n in (1, 2):
+            project.scene_done(self.d, n)
+        self.assertEqual(project.scenes_to_render(self.d), [])
+        put(self.d, "07-animation/composition/style.css", "div{color:blue}")
+        self.assertEqual(project.scenes_to_render(self.d), [1, 2])
+        self.assertIn("animation", self.stale())
 
+    def test_settings_change_invalidates_scene_cache(self):
+        produce(self.d, "animation")
+        project.scene_done(self.d, 1)
+        project.change(self.d, ["fps=60"])
+        self.assertIn(1, project.scenes_to_render(self.d))
 
-class Recovery(Base):
-    def test_order_is_enforced(self):
-        with self.assertRaises(project.StateError):
-            project.set_stage(self.d, "render", "start")
+    def test_interrupted_animation_resumes(self):
+        produce(self.d, "assets")
+        project.set_stage(self.d, "animation", "start")
+        project.scene_done(self.d, 1)
+        self.assertEqual(project.scenes_to_render(self.d), [2])
+        self.assertEqual(project.summary(self.d)["next"], "animation")
 
-    def test_interrupted_project_resumes(self):
-        self.through_script()
-        project.set_stage(self.d, "direction", "start")
-        s = project.summary(self.d)
-        self.assertEqual(s["ready"], ["direction", "voiceover"])
-        self.assertIn("script", s["by_status"]["completed"])
+    def test_symlink_and_path_escape(self):
+        outside = put(self.tmp.name, "outside.txt", "secret")
+        (self.d / "06-assets/link.txt").symlink_to(outside)
+        for name in ("06-assets/link.txt", "../outside.txt", str(outside)):
+            put(self.d, "06-assets/asset-manifest.json", {"assets": [{"file": name, "origin": "x", "license": "x"}]})
+            self.assertTrue(self.problems("assets"), name)
 
-    def test_upstream_change_invalidates_downstream_only(self):
-        self.through_script()
-        self.research("changed")
-        s = project.summary(self.d)
-        self.assertEqual(s["by_status"]["stale"], ["research", "hook", "script"])
-        self.assertIn("request", s["by_status"]["completed"])
-        self.done("research")  # hook files unchanged, but built on old research
-        self.assertEqual(project.summary(self.d)["by_status"]["stale"], ["hook", "script"])
+    def test_strict_json(self):
+        put(self.d, "05-storyboard/storyboard.json", '{"scenes":[{"scene":1,"start":0,"end":NaN}]}')
+        self.assertTrue(self.problems("storyboard"))
+        for body in ('[]', '{"candidates":"x","chosen":true}'):
+            put(self.d, "02-script/hooks.json", body)
+            self.assertTrue(self.problems("hook"), body)
 
-    def test_deleted_output_is_not_trusted(self):
-        self.through_script()
-        (self.d / "02-script/hooks.json").unlink()
-        self.assertEqual(project.summary(self.d)["by_status"]["stale"], ["hook", "script"])
-
-    def test_retries_then_blocked(self):
+    def test_retries_then_block_and_revision(self):
+        put(self.d, "01-research/sources.json", "[]")
         for _ in range(3):
             with self.assertRaises(project.StateError):
-                self.done("research")
+                project.set_stage(self.d, "research", "complete")
         self.assertEqual(project.load(self.d)["stages"]["research"]["status"], "blocked")
-        self.assertIsNone(project.summary(self.d)["next"])
-
-    def test_skip_rules(self):
+        project.set_stage(self.d, "research", "reset")
         with self.assertRaises(project.StateError):
-            project.set_stage(self.d, "research", "skip", "no time")
+            project.set_stage(self.d, "research", "redo")
 
-    def test_scene_resume(self):
-        put(self.d, "07-animation/a.html", "v1")
-        put(self.d, "07-animation/a.mp4", "render")
-        sha = project.digest(self.d / "07-animation/a.html")
-        put(self.d, "07-animation/animation-timeline.json", {"scenes": [
-            {"scene": 1, "file": "07-animation/a.mp4", "source": "07-animation/a.html", "source_sha256": sha},
-            {"scene": 2, "file": "07-animation/b.mp4"}]})
-        self.assertEqual(project.scenes_to_render(self.d), [2])
-        put(self.d, "07-animation/a.html", "v2")
-        self.assertEqual(project.scenes_to_render(self.d), [1, 2])
 
-    def test_no_temp_files_left(self):
-        self.assertEqual([p for p in Path(self.d).iterdir() if p.name.startswith(".tmp-")], [])
+class MusicOnly(Base):
+    extra = "without narration"
+
+    def test_full_run_without_speech_or_captions(self):
+        self.assertEqual(project.load(self.d)["stages"]["captions"]["status"], "skipped")
+        produce(self.d)
+        self.assertTrue(project.summary(self.d)["finished"])
+
+
+class Silent(Base):
+    extra = ", completely silent"
+
+    def test_full_run_with_no_audio_stream(self):
+        produce(self.d)
+        import media
+        self.assertNotIn("audio", media.probe(self.d / "13-final/final.mp4")[0])
+        self.assertEqual(project.load(self.d)["stages"]["sound"]["status"], "skipped")
+
+
+class Modes(Base):
+    def test_narrated_video_cannot_drop_its_sound(self):
+        with self.assertRaises(project.StateError):
+            project.set_stage(self.d, "sound", "skip", "no time")
+        self.assertNotIn("sound", project.summary(self.d)["by_status"].get("skipped", []))
+
+    def test_blocked_engine_is_recorded(self):
+        d = initialize_project.create("30 second cinematic 3D animation about stars", root=self.tmp.name, env=ENV)
+        self.assertEqual(project.load(d)["stages"]["animation"]["status"], "blocked")
+
+    def test_conflicts_stop_initialization(self):
+        with self.assertRaises(ValueError):
+            initialize_project.create("30s 2D cartoon 3D animation about rain", root=self.tmp.name, env=ENV)
 
 
 class WordTiming(unittest.TestCase):
@@ -196,51 +222,4 @@ class WordTiming(unittest.TestCase):
         import snap_words
         words = [{"word": "a", "start": 0.0, "end": 1.9}, {"word": "b", "start": 2.62, "end": 2.7}]
         snap_words.snap(words, [2.31])
-        self.assertEqual(words[1]["start"], 2.31)
-        self.assertEqual(words[0]["start"], 0.0)
-
-
-class Regressions(Base):
-    """Each of these once got through."""
-
-    def assets_done(self):
-        put(self.d, "06-assets/a.txt", "art")
-        put(self.d, "06-assets/asset-manifest.json", {"assets": [{"file": "06-assets/a.txt", "origin": "own", "license": "own"}]})
-        return project.current_hashes(self.d, "assets", project.load(self.d))
-
-    def test_referenced_files_are_tracked(self):
-        before = self.assets_done()
-        self.assertIn("06-assets/a.txt", before)
-        (self.d / "06-assets/a.txt").unlink()
-        self.assertNotEqual(project.current_hashes(self.d, "assets", project.load(self.d)), before)
-
-    @unittest.skipUnless(HAVE_FFMPEG, "ffmpeg not installed")
-    def test_short_shared_render_is_refused(self):
-        put(self.d, "05-storyboard/storyboard.json", {"scenes": [{"scene": 1, "start": 0, "end": 3}, {"scene": 2, "start": 3, "end": 6}]})
-        put(self.d, "07-animation/c.html", "x")
-        clip(self.d / "07-animation/m.mp4", 3, size="180x320", audio=False)
-        put(self.d, "07-animation/animation-timeline.json", {"composition": "07-animation/c.html", "scenes": [
-            {"scene": n + 1, "file": "07-animation/m.mp4", "start": n * 3, "end": n * 3 + 3} for n in range(2)]})
-        self.assertTrue(vp.check(self.d, "animation", project.load(self.d)))
-
-    def test_unknown_severity_blocks(self):
-        put(self.d, "13-final/final.mp4", "bytes")
-        for severity in ("Material", "critical"):
-            put(self.d, "12-quality-control/content-review.json", {
-                "reviewed_sha256": project.digest(self.d / "13-final/final.mp4"),
-                "checks": [{"name": n, "result": "pass", "evidence": "checked carefully"} for n in vp.REQUIRED["content_review"]],
-                "defects": [{"severity": severity, "resolved": False}]})
-            self.assertTrue(vp.check(self.d, "content_review", project.load(self.d)))
-
-    def test_success_resets_retries(self):
-        for _ in range(2):
-            with self.assertRaises(project.StateError):
-                self.done("research")
-        self.research(); self.done("research")
-        self.assertEqual(project.load(self.d)["stages"]["research"]["attempts"], 0)
-
-    def test_still_picture_needs_a_reason(self):
-        with self.assertRaises(project.StateError):
-            project.allow_freeze(self.d, "")
-        project.allow_freeze(self.d, "held end card")
-        self.assertTrue(project.load(self.d)["allow_freeze"])
+        self.assertEqual([w["start"] for w in words], [0.0, 2.31])

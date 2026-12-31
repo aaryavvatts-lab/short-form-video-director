@@ -3,10 +3,10 @@
 import argparse, json, re, sys
 from pathlib import Path
 import media
+from request import RESOLUTIONS, FPS
 
-SPEC = {"width": 1080, "height": 1920, "fps": (30, 60), "video": "h264", "pix_fmt": "yuv420p", "audio": "aac",
-        "rate": "48000", "tolerance": 0.5, "lufs": (-16.0, -12.0), "true_peak": -1.0,
-        "max_black": 0.5, "max_freeze": 2.5, "max_silence": 4.0}
+SPEC = {"video": "h264", "pix_fmt": "yuv420p", "audio": "aac", "rate": "48000", "tolerance": 0.5,
+        "lufs": (-16.0, -12.0), "true_peak": -1.0, "max_black": 0.5, "max_freeze": 2.5, "max_silence": 4.0}
 
 
 def faststart(path):
@@ -26,14 +26,21 @@ def faststart(path):
             f.seek(size - 8, 1)
 
 
-def check(path, seconds, fps=None, allow_freeze=False):
+def loudness(path):
+    log = media.filtered(path, "a", "ebur128=peak=true")
+    summary = log[log.rindex("Summary:"):]
+    return (float(re.search(r"I:\s+(-?[\d.]+) LUFS", summary)[1]),
+            float(re.search(r"Peak:\s+(-?[\d.]+|-inf) dBFS", summary)[1]))
+
+
+def check(path, seconds, fps=None, allow_freeze=False, width=1080, height=1920, silent=False):
     """List of (name, passed, detail). A check that cannot run is a failure."""
     out = []
 
     def test(name, fn):
         try:
             ok, detail = fn()
-        except (media.MediaError, OSError, KeyError, ValueError, ZeroDivisionError) as e:
+        except (media.MediaError, OSError, KeyError, ValueError, ZeroDivisionError, TypeError) as e:
             ok, detail = False, str(e)
         out.append((name, bool(ok), str(detail)))
         return ok
@@ -45,42 +52,35 @@ def check(path, seconds, fps=None, allow_freeze=False):
     except (media.MediaError, ValueError) as e:
         return out + [("readable media", False, str(e))]
     v, a = streams.get("video"), streams.get("audio")
-    test("has video and audio streams", lambda: (v and a, sorted(streams)))
-    if not (v and a):
+    wanted = bool(v and not a) if silent else bool(v and a)
+    test("streams match the production mode", lambda: (wanted, sorted(streams)))
+    if not wanted:
         return out
 
     def rate():
-        num, den = v["avg_frame_rate"].split("/")
-        value = float(num) / float(den)
-        wanted = (fps,) if fps else SPEC["fps"]
-        return any(abs(value - w) < 0.01 for w in wanted), "%.3f" % value
+        value = media.picture(path)[2]
+        allowed = (fps,) if fps else FPS
+        return any(abs(value - x) < 0.01 for x in allowed), "%.3f" % value
 
-    test("resolution 1080x1920", lambda: ((v["width"], v["height"]) == (SPEC["width"], SPEC["height"]), "%sx%s" % (v["width"], v["height"])))
+    test("resolution %dx%d" % (width, height), lambda: ((v["width"], v["height"]) == (width, height), "%sx%s" % (v["width"], v["height"])))
     test("square pixels", lambda: (v.get("sample_aspect_ratio", "1:1") in ("1:1", "0:1"), v.get("sample_aspect_ratio")))
     test("video h264 yuv420p", lambda: (v["codec_name"] == SPEC["video"] and v["pix_fmt"] == SPEC["pix_fmt"], "%s %s" % (v["codec_name"], v.get("pix_fmt"))))
-    test("audio aac 48 kHz", lambda: (a["codec_name"] == SPEC["audio"] and a["sample_rate"] == SPEC["rate"], "%s %s" % (a["codec_name"], a.get("sample_rate"))))
     test("frame rate", rate)
     test("video length", lambda: (abs(float(v["duration"]) - seconds) <= SPEC["tolerance"], v["duration"]))
-    test("audio length", lambda: (abs(float(a["duration"]) - seconds) <= SPEC["tolerance"], a["duration"]))
-    test("streams end together", lambda: (abs(float(v["duration"]) - float(a["duration"])) <= 0.2, "%s vs %s" % (v["duration"], a["duration"])))
     test("faststart", lambda: (faststart(path), "index before media"))
     test("decodes cleanly", lambda: (media.decode(path) is None, "ok"))
-
-    def loudness():
-        log = media.filtered(path, "a", "ebur128=peak=true")
-        summary = log[log.rindex("Summary:"):]
-        lufs = float(re.search(r"I:\s+(-?[\d.]+) LUFS", summary)[1])
-        peak = re.search(r"Peak:\s+(-?[\d.]+|-inf) dBFS", summary)[1]
-        return lufs, float(peak)
-
-    test("loudness -16 to -12 LUFS", lambda: (SPEC["lufs"][0] <= loudness()[0] <= SPEC["lufs"][1], loudness()[0]))
-    test("true peak at or under -1 dB", lambda: (loudness()[1] <= SPEC["true_peak"], loudness()[1]))
 
     def gaps(kind, expression, pattern, label):
         found = re.findall(pattern, media.filtered(path, kind, expression))
         return not found, "%s at %s" % (label, found[:3]) if found else "none"
 
-    test("no silent gap", lambda: gaps("a", "silencedetect=noise=-50dB:d=%s" % SPEC["max_silence"], r"silence_start: (-?[\d.]+)", "silence"))
+    if not silent:
+        test("audio aac 48 kHz", lambda: (a["codec_name"] == SPEC["audio"] and a["sample_rate"] == SPEC["rate"], "%s %s" % (a["codec_name"], a.get("sample_rate"))))
+        test("audio length", lambda: (abs(float(a["duration"]) - seconds) <= SPEC["tolerance"], a["duration"]))
+        test("streams end together", lambda: (abs(float(v["duration"]) - float(a["duration"])) <= 0.2, "%s vs %s" % (v["duration"], a["duration"])))
+        test("loudness -16 to -12 LUFS", lambda: (SPEC["lufs"][0] <= loudness(path)[0] <= SPEC["lufs"][1], loudness(path)[0]))
+        test("true peak at or under -1 dB", lambda: (loudness(path)[1] <= SPEC["true_peak"], loudness(path)[1]))
+        test("no silent gap", lambda: gaps("a", "silencedetect=noise=-50dB:d=%s" % SPEC["max_silence"], r"silence_start: (-?[\d.]+)", "silence"))
     test("no black gap", lambda: gaps("v", "blackdetect=d=%s:pix_th=0.05" % SPEC["max_black"], r"black_start:(-?[\d.]+)", "black"))
     if not allow_freeze:
         test("no frozen stretch", lambda: gaps("v", "freezedetect=n=-60dB:d=%s" % SPEC["max_freeze"], r"freeze_start: (-?[\d.]+)", "frozen"))
@@ -91,11 +91,14 @@ def main():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("video")
     a.add_argument("--seconds", type=float, required=True)
-    a.add_argument("--fps", type=int, choices=SPEC["fps"])
-    a.add_argument("--allow-freeze", action="store_true", help="for an intentionally still ending; say why in the review")
+    a.add_argument("--fps", type=int, choices=FPS)
+    a.add_argument("--resolution", choices=list(RESOLUTIONS), default="1080p")
+    a.add_argument("--silent", action="store_true", help="intentionally no audio stream")
+    a.add_argument("--allow-freeze", action="store_true")
     a.add_argument("--report")
     x = a.parse_args()
-    results = check(x.video, x.seconds, x.fps, x.allow_freeze)
+    w, h = RESOLUTIONS[x.resolution]
+    results = check(x.video, x.seconds, x.fps, x.allow_freeze, w, h, x.silent)
     for name, ok, detail in results:
         print("PASS" if ok else "FAIL", name, "" if ok else "(%s)" % detail)
     passed = all(ok for _, ok, _ in results)

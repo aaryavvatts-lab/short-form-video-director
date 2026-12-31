@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Score every registry skill for every stage and explain the choice. Same inputs, same plan."""
 import argparse, json, re, sys
-import lib, request
+import engines, lib, request
 from stages import STAGES
 
 # Skills read and judged dependable for a stage. A flat bonus: position carries no meaning.
@@ -21,28 +21,13 @@ REVIEWED = {
     "render": {"ffmpeg-skill", "ffmpeg", "hyperframes-cli"},
     "qc": {"video-check", "review-loop", "export-checklist", "video-debug"},
 }
-RELATED = {"low-poly": {"3d"}, "3d": {"low-poly"}, "blender": {"3d"}, "stickman": {"cartoon-2d"},
+RELATED = {"low-poly": {"3d"}, "3d": {"low-poly"}, "blender": {"3d"}, "cinematic-3d": {"3d"}, "character": {"cartoon-2d", "story"},
+           "product": {"motion-graphics"}, "abstract": {"motion-graphics"}, "stickman": {"cartoon-2d"},
            "science": {"explainer"}, "math": {"science", "explainer"}, "documentary": {"story"},
            "faceless": {"story"}, "story": {"faceless"}, "typography": {"motion-graphics"},
            "mixed-media": {"motion-graphics"}}
 SPECIFIC_LOOKS = {"cartoon-2d", "stickman", "3d", "low-poly", "math", "typography"}
 STOP = {"video", "make", "short", "animated", "animation", "second", "seconds", "about", "with", "that", "this", "what", "would", "happen", "create", "they", "does", "from"}
-
-
-def engine_for(req, env):
-    """(engine, warnings). Only engines whose runtime is actually present."""
-    have = {"hyperframes": bool(env.get("hyperframes")) and lib.usable(env, "node") and bool(env.get("chrome")),
-            "remotion": bool(env.get("remotion")) and lib.usable(env, "node"),
-            "blender": bool(env.get("blender")), "manim": bool(env.get("manim"))}
-    wanted = {"blender": ["blender", "hyperframes", "remotion"], "math": ["manim", "hyperframes", "remotion"]}.get(
-        req["style"], ["hyperframes", "remotion"])
-    warnings = []
-    pick = next((e for e in wanted if have[e]), None)
-    if wanted[0] in ("blender", "manim") and not have[wanted[0]]:
-        warnings.append("%s is not available; using %s. Say if you want it installed." % (wanted[0].capitalize(), pick or "nothing"))
-    if not pick:
-        warnings.append("No animation runtime found locally. Installing HyperFrames or Remotion needs your approval.")
-    return pick, warnings
 
 
 def score(r, stage, req, engine, words):
@@ -72,7 +57,7 @@ def score(r, stage, req, engine, words):
         elif near:
             add(2, "related style")
     if r.get("engine") and engine and stage in ("animation", "captions", "render", "editing", "direction"):
-        if r["engine"] == engine or (r["engine"] == "three" and req["style"] in ("3d", "low-poly")):
+        if r["engine"] == engine:
             add(3, "matches engine " + engine)
         else:
             add(-6, "tied to " + r["engine"])
@@ -91,22 +76,29 @@ def score(r, stage, req, engine, words):
     return total, reasons
 
 
+def relevant(r):
+    """Its own words say it is about video work."""
+    return bool(re.search(r"video|animat|caption|sound|voice|storyboard|render|footage|shorts|reels", r.get("purpose", "") + " " + r["name"], re.I))
+
+
 def plan(text, seconds=None, style=None, env=None, records=None):
     env = env or lib.environment()
     if records is None:
         import discover_skills
         records = discover_skills.build(env)
     req = request.interpret(text, seconds, style)
-    engine, warnings = engine_for(req, env)
+    choice = engines.choose(req["style"], env, req["software"])
+    engine, warnings = choice["engine"], [choice["message"]] if choice["message"] else []
     words = set(re.findall(r"[a-z]{4,}", req["topic"].lower())) - STOP
-    out = {"request": req, "engine": engine, "warnings": warnings, "questions": [], "stages": {},
+    out = {"request": req, "engine": engine, "engine_choice": choice, "warnings": warnings, "questions": [], "stages": {},
            "timing_model": "narration audio" if req["narrated"] else "beat timing, no narration"}
     if req["seconds"] is None:
         out["questions"].append("How long should the video be, in seconds?")
+    out["questions"] += ["Which do you want? " + c for c in req["conflicts"]]
     if req["also"]:
         warnings.append("Several looks named; leading with %s, adding %s where it helps." % (req["style"], ", ".join(req["also"])))
     for stage_id, (title, needs, outputs, capability, _) in STAGES.items():
-        if capability is None or (capability == "voiceover" and not req["narrated"]):
+        if capability is None or (capability == "voiceover" and not req["narrated"]) or (capability == "captions" and req["captions"] == "none") or (capability == "sound" and req["audio_mode"] == "silent"):
             continue
         ranked, rejected = [], []
         for r in records:
@@ -122,8 +114,9 @@ def plan(text, seconds=None, style=None, env=None, records=None):
         ranked.sort(key=lambda x: (-x[0], x[1]))
         rejected.sort(key=lambda x: (-x[0], x[1]))
         best = ranked[0] if ranked and ranked[0][0] > 0 else None
-        support = [x for x in ranked[1:3] if best and x[0] >= best[0] - 6 and x[0] > 5]
-        rest = [x for x in ranked[1:] if x not in support and x[0] > 2]
+        support = [x for x in ranked[1:3] if best and x[0] >= best[0] - 6 and x[0] > 5 and (x[1] in REVIEWED.get(capability, ()) or relevant(x[3]))]
+        rest = [x for x in ranked[1:] if x not in support and x[0] > 4
+                and (x[1] in REVIEWED.get(capability, ()) or (x[3]["stages"][0] == capability and relevant(x[3])))]
         out["stages"][stage_id] = {
             "primary": best and best[1], "supporting": [x[1] for x in support], "fallback": [x[1] for x in rest[:2]],
             "why": best[2] if best else ["no usable skill; do this stage directly"],
@@ -133,6 +126,8 @@ def plan(text, seconds=None, style=None, env=None, records=None):
             "rejected": [{"name": n, "why": w} for _, n, w in rejected[:3]]
             + [{"name": x[1], "why": "scored %g, lower than the chosen skill" % x[0]} for x in rest[2:4]],
         }
+    if choice["status"] != "ready":
+        out["stages"]["animation"]["availability"] = choice["status"]
     v = out["stages"].get("voiceover")
     if v and not env.get("ELEVENLABS_API_KEY"):
         v["local_fallback"] = "local neural voice if its model is cached, else system voice (say)" if env.get("say") else "local neural voice if cached, else ask for a recording"
@@ -153,7 +148,8 @@ def main():
     except request.RequestError as e:
         sys.exit("Cannot use this request: %s" % e)
     if args.brief:
-        print(json.dumps(p["request"]), "| engine", p["engine"])
+        r = p["request"]
+        print(r["topic"], "|", r["seconds"], "s |", r["style"], "| %dx%d@%d |" % (r["width"], r["height"], r["fps"]), r["audio_mode"], "| captions", r["captions"], "| engine", p["engine"], p["engine_choice"]["status"])
         for k, s in p["stages"].items():
             print("%-18s %s  + %s  / %s" % (k, s["primary"], ",".join(s["supporting"]), ",".join(s["fallback"])))
         for w in p["warnings"] + p["questions"]:

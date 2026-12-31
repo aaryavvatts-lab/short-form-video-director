@@ -1,0 +1,11 @@
+{
+ "output": "08-editing/edit.mp4",
+ "clips": [
+  {
+   "file": "07-animation/master.mp4",
+   "in": 0,
+   "out": 3,
+   "transition_s": 0
+  }
+ ]
+}

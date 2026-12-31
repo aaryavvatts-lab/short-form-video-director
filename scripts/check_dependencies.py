@@ -13,6 +13,8 @@ for name, value in env.items():
         state = "%s, below %d.%d" % ((value,) + lib.MINIMUM[name])
     else:
         state = "installed" + (" " + value if isinstance(value, str) and value[:1].isdigit() else "")
+    if name == "transcriber" and not value:
+        state = "not available: narrated videos cannot be verified (needs faster-whisper with a cached model)"
     print("%-20s %s" % (name, state))
 if not (lib.usable(env, "ffmpeg") and env["ffprobe"]):
     sys.exit("ffmpeg 6+ and ffprobe are required")

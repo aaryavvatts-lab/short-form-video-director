@@ -80,7 +80,7 @@ class Router(unittest.TestCase):
     def test_relevance(self):
         self.assertIn(plan("A 30 second cartoon about rain")["stages"]["animation"]["primary"],
                       {"cartoon-shorts", "short-animation-skill", "story-animator", "hyperframes"})
-        self.assertIn(plan("A 30 second 3D video about rain")["stages"]["animation"]["primary"], {"lowpoly-shorts", "threejs-impl-animation"})
+        self.assertIn(plan("A 30 second 3D video about rain", env=dict(ENV, three="/x/three"))["stages"]["animation"]["primary"], {"lowpoly-shorts", "threejs-impl-animation"})
         self.assertNotEqual(plan("A 45 second video about why humans dream")["stages"]["animation"]["primary"], "lowpoly-shorts")
 
     def test_transparent_and_deterministic(self):
@@ -90,10 +90,10 @@ class Router(unittest.TestCase):
         for key in ("why", "rejected", "availability", "requires", "inputs", "outputs"):
             self.assertIn(key, s)
 
-    def test_blender_missing(self):
+    def test_blender_missing_blocks_instead_of_substituting(self):
         p = plan("A 30 second Blender animation of a rocket")
-        self.assertEqual(p["engine"], "hyperframes")
-        self.assertTrue(any("Blender" in w for w in p["warnings"]))
+        self.assertEqual(p["engine_choice"]["status"], "blocked")
+        self.assertEqual(p["engine_choice"]["fidelity"], "incompatible")
         self.assertFalse(any(n.startswith("blender") for n in self.names(p)))
 
     def test_no_voice_key(self):
@@ -110,8 +110,7 @@ class Router(unittest.TestCase):
     def test_no_runtime_warns(self):
         env = dict(ENV, hyperframes=None, node=None)
         p = plan("30s cartoon about rain", env=env)
-        self.assertIsNone(p["engine"])
-        self.assertTrue(any("approval" in w for w in p["warnings"]))
+        self.assertEqual((p["engine"], p["engine_choice"]["status"]), (None, "blocked"))
 
     def test_missing_length_is_asked(self):
         self.assertTrue(plan("make a video about sleep")["questions"])
@@ -127,3 +126,52 @@ class RequestRegressions(unittest.TestCase):
         self.assertIsNone(request.duration("Make a video about 90s music")[0])
         self.assertEqual(request.duration("a video about the 1980s, 45 seconds")[0], 45)
         self.assertEqual(request.duration("a 90s video")[0], 90)
+
+
+class Engines(unittest.TestCase):
+    def test_cinematic_3d_never_falls_to_html(self):
+        import engines
+        c = engines.choose("cinematic-3d", ENV)
+        self.assertEqual((c["status"], c["fidelity"]), ("blocked", "incompatible"))
+        self.assertEqual(engines.choose("cinematic-3d", dict(ENV, blender=True))["engine"], "blender")
+        three = engines.choose("cinematic-3d", dict(ENV, three="/x"))
+        self.assertEqual((three["engine"], three["status"]), ("three", "needs_approval"))
+        self.assertEqual(engines.choose("low-poly", dict(ENV, three="/x"))["status"], "ready")
+
+    def test_named_software_is_not_swapped(self):
+        import engines
+        self.assertEqual(engines.choose("math", ENV, ["manim"])["status"], "needs_approval")
+
+
+class Requirements(unittest.TestCase):
+    def test_key_value_form(self):
+        r = request.interpret("/short-form-video-director\n\nTopic: Why humans dream\nDuration: 45 seconds\nStyle: Cinematic 3D animation\nResolution: 4K")
+        self.assertEqual((r["topic"], r["seconds"], r["style"], r["width"], r["height"]), ("Why humans dream", 45, "cinematic-3d", 2160, 3840))
+
+    def test_resolution_rate_platform_language(self):
+        r = request.interpret("Make a 60-second 4K cinematic animation explaining black holes for TikTok at 24 fps in Spanish")
+        self.assertEqual((r["width"], r["fps"], r["platform"], r["language"]), (2160, 24, "tiktok", "spanish"))
+
+    def test_audio_and_caption_modes(self):
+        for text, audio, caps in [("30s video about rain", "narrated", "burned"), ("30s video about rain, no captions", "narrated", "none"),
+                                  ("30s video about rain with srt only", "narrated", "srt"), ("30s video about rain without narration", "music", "none"),
+                                  ("30s completely silent video about rain", "silent", "none")]:
+            r = request.interpret(text)
+            self.assertEqual((r["audio_mode"], r["captions"]), (audio, caps), text)
+
+    def test_conflicts_are_reported(self):
+        for text in ("a 30 second or maybe 60 second video about rain", "30s 2D cartoon 3D animation about rain",
+                     "30s 4K 1080p video about rain"):
+            self.assertTrue(request.interpret(text)["conflicts"], text)
+
+    def test_fiction_needs_no_sources(self):
+        self.assertFalse(request.interpret("a 25 second humorous animated story using original cartoon characters")["factual"])
+
+class SubjectNumbers(unittest.TestCase):
+    def test_a_number_in_the_subject_is_not_the_length(self):
+        r = request.interpret("a video about 5 minute crafts, 20 seconds")
+        self.assertEqual((r["seconds"], r["topic"], r["conflicts"]), (20, "5 minute crafts", []))
+
+    def test_topic_without_about(self):
+        r = request.interpret("Create a 25-second humorous animated story using original cartoon characters.")
+        self.assertEqual((r["seconds"], r["topic"]), (25, "humorous animated story using original cartoon characters"))
