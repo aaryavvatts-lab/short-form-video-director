@@ -40,7 +40,7 @@ Needs Python 3.9+, ffmpeg 6+ with libass, Node 22+ with HyperFrames or Remotion,
 | 12 s narrated explainer, captions burned | real render, narration checked by a local recogniser |
 | Caption-only revision, script or topic change, interrupted animation, failed render, missing engine, conflicting requests | automated tests |
 | 30 s explainer, 45 s character story, 60 s cinematic 3D | **not produced**; 3D is blocked without Blender |
-| Linux | **not tried** |
+| Linux | automated tests pass on Ubuntu 24.04; real-recogniser tests skipped there, and no full video produced |
 
 ## Skill database
 [`SKILLS.md`](SKILLS.md) lists skills with source and licence. It names them; it does not contain them. Install what you want from the original projects, under their licences.
