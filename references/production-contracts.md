@@ -1,17 +1,16 @@
-# Shared project files
-| Stage | Writes | Contract |
-|---|---|---|
-| research | 01-research/research.md, sources.json | every claim has a source URL |
-| script | 02-script/script.md | spoken words only, plus chosen hook |
-| direction | 03-creative-direction/creative-brief.md | palette, type, characters, camera, motion |
-| voiceover | 04-voiceover/voiceover.wav, word-timestamps.json | [{"word","start","end"}] in seconds |
-| storyboard | 05-storyboard/storyboard.json, shot-list.json | contiguous scenes from 0 to the requested length |
-| assets | 06-assets/asset-manifest.json | file, origin, license |
-| animation | 07-animation/animation-timeline.json | scene, file, start, end |
-| editing | 08-editing/edit-decision-list.json | ordered clips and transitions |
-| sound | 09-sound-design/sound-cues.json | time, file, gain |
-| captions | 10-captions/captions.srt | matches the narration |
-| render | 13-final/final.mp4 | see platform-specifications |
-| quality | 12-quality-control/quality-report.json | three reviews, pass or fail |
-
-Change an upstream file and `validate_project.py` marks what depends on it as stale. Redo only those.
+# File formats checked by the validators
+- research: `research.md` (200+ characters), `sources.json` `[{"claim","url"}]`
+- hook: `hooks.json` `{"candidates":[{"line","visual","clarity":1-5,"originality":1-5}],"chosen":0}`
+- script: `script.md`; headings, `>` quotes and `[directions]` are not spoken
+- direction: `creative-brief.md` with filled headings Art direction, Palette, Type, Characters, Camera, Motion
+- voiceover: `voiceover.wav` and `word-timestamps.json` `{"source":"measured|sentence|estimated","words":[{"word","start","end"}]}`; silent videos use `{"source":"beats","beats":[{"start","end"}]}`
+- storyboard: `{"scenes":[...]}` contiguous from 0 to the duration; see templates
+- assets: `{"assets":[{"file","origin","license"}]}`, files inside the project
+- animation: `{"composition":"07-animation/...","scenes":[{"scene","file","start","end","source","source_sha256"}]}`
+- editing: `{"output":"08-editing/edit.mp4","clips":[{"file","in","out"}]}`
+- sound: `sound-cues.json` `{"cues":[{"time","file","gain_db"}]}` and `mix.wav`
+- captions: `captions.srt`
+- reviews: `{"reviewed_sha256","checks":[{"name","result":"pass|fail|not run","evidence"}],"defects":[{"severity":"material|minor","note","resolved"}]}`
+- corrections: `{"corrections":[],"final_sha256"}`
+- delivery: `13-final/publish.md`, `cover.png`, `captions.srt`
+Paths are relative to the project folder.

@@ -1,9 +1,10 @@
 {
+ "id": "",
  "topic": "",
  "duration_s": 0,
  "platform": "vertical",
  "fps": 30,
+ "narrated": true,
  "style": "",
- "voice": "",
  "stages": {}
 }

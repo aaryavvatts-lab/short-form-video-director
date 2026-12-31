@@ -1,10 +1,13 @@
 {
+ "composition": "07-animation/composition/index.html",
  "scenes": [
   {
    "scene": 1,
-   "file": "",
+   "file": "07-animation/master.mp4",
    "start": 0.0,
-   "end": 3.0
+   "end": 3.0,
+   "source": "",
+   "source_sha256": ""
   }
  ]
 }

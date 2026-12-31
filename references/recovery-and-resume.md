@@ -1,2 +1,6 @@
-# Resume
-Run `validate_project.py <project>`. Continue at `next`; redo `stale` stages; fix `errors` first. Never redo a stage listed in `done`. For a change request, edit the earliest affected file and let the check find what depends on it. If a render stops, keep finished scene renders and render only the missing ones.
+# Resume and revise
+- `project.py status <project>` rechecks file hashes. Changed or missing files make that stage and everything built on it `stale`; unrelated stages stay completed.
+- Work through `ready`. Stages listed together there are independent.
+- `project.py scenes <project>` lists only the scenes that need rendering again.
+- `block` records a real blocker; `reset` clears it. Only captions and sound may be `skip`ped, with a reason.
+- State writes are atomic and locked. Each video has its own folder and id.

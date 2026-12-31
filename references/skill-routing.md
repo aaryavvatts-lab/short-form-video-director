@@ -1,6 +1,4 @@
 # Routing
-`scripts/route.py` is the router. It matches the style, takes the first available engine, and picks one primary, at most one supporting and two fallbacks per stage.
+`route.py "<request>" [--seconds N] [--style S] [--brief]` scores every registry skill for each stage: stage fit, a reviewed list, requested look, engine match, topic words, narrowness, cost and availability. The output gives the primary, supporting and fallback skills, the reasons, rejected ones, required dependencies, inputs and outputs.
 
-Roles: PRIMARY leads a stage. SUPPORTING improves it. SPECIALIZED is used only when the topic or look calls for it. FALLBACK replaces a failed primary. UNAVAILABLE needs a missing app or key. NOT APPLICABLE is everything else.
-
-Override the router when the request clearly calls for another skill, and write why in creative-brief.md. Specialized matches are suggestions by name: read the skill's description before using one. Activate skills with the Skill tool by exact name; if a skill cannot be invoked, follow its SKILL.md directly. Never invent a name.
+The score is a baseline, not a judgement of quality. Before using the primary, read its description; choose a supporting or fallback skill if it clearly fits better and note why in the brief. Never invent a name. Rebuild the registry after installing skills: `discover_skills.py`.

@@ -1,6 +1,7 @@
 # Three reviews
-1. Content: facts against sources, hook, story, narration, pacing, payoff.
-2. Visual: extract a frame every second and look: graphics, consistency, camera, transitions, type, captions, composition.
-3. Technical: `python3 <here>/scripts/validate_export.py 13-final/final.mp4 --seconds N --report 12-quality-control/technical.json`, then check audio and caption sync at start, middle and end.
+Each review is a JSON file with the hash of the current final.mp4, so any re-render forces a new review.
+1. Content: facts, hook, script, story, narration, pacing, payoff.
+2. Visual: animation, graphics, consistency, camera, transitions, type, captions, composition. Look at real frames: at least three per scene and both sides of each transition.
+3. Technical: export validation, audio sync, caption sync. Run `validate_export.py`; compare word times with picture at start, middle and end.
 
-Fix real defects, re-render, check again. Mark a check you could not run as "not run", never as passed.
+Give evidence for every check. A check you could not perform is `not run`, which blocks completion: say so instead of passing it. Fix material defects, re-render, review again. Where helper workers exist, use a fresh one for the visual review.

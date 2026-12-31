@@ -1,9 +1,18 @@
 #!/usr/bin/env python3
-"""Report which tools, apps and keys are present. Exit 1 if rendering is impossible."""
+"""Report what this machine can do. Looks only; installs nothing and calls no service."""
 import sys
 import lib
 
 env = lib.environment()
-for k, v in env.items():
-    print("%-20s %s" % (k, "present" if v else "missing"))
-sys.exit(0 if env["ffmpeg"] and env["ffprobe"] else 1)
+for name, value in env.items():
+    if name in lib.KEYS:
+        state = "configured (not tested)" if value else "not configured"
+    elif not value:
+        state = "not installed"
+    elif name in lib.MINIMUM and not lib.meets(name, value):
+        state = "%s, below %d.%d" % ((value,) + lib.MINIMUM[name])
+    else:
+        state = "installed" + (" " + value if isinstance(value, str) and value[:1].isdigit() else "")
+    print("%-20s %s" % (name, state))
+if not (lib.usable(env, "ffmpeg") and env["ffprobe"]):
+    sys.exit("ffmpeg 6+ and ffprobe are required")

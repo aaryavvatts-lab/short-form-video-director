@@ -1,14 +1,11 @@
 {
- "content": {
-  "status": "not run",
-  "notes": []
- },
- "visual": {
-  "status": "not run",
-  "notes": []
- },
- "technical": {
-  "status": "not run",
-  "notes": []
- }
+ "reviewed_sha256": "",
+ "checks": [
+  {
+   "name": "",
+   "result": "not run",
+   "evidence": ""
+  }
+ ],
+ "defects": []
 }

@@ -1,35 +1,26 @@
 #!/usr/bin/env python3
-"""Build the full local registry: one record per catalogued skill."""
-import json, re, sys
+"""Merge the catalog (data/skills.json) with what is installed into local/registry.json.
+
+Skills installed after the catalog was written are picked up automatically when their
+description is about video work, so the router never needs editing for a new skill.
+"""
+import json, re
+from pathlib import Path
 import lib
+from classify import classify
+from stages import STAGES
 
-STAGES = {1: ["animation", "editing"], 2: ["animation"], 3: ["animation", "assets"], 4: ["animation", "motion"],
-          5: ["animation", "storyboard"], 6: ["hook", "script"], 7: ["research"], 8: ["script"], 9: ["storyboard"],
-          10: ["direction"], 11: ["voiceover"], 12: ["voiceover", "captions"], 13: ["editing"], 14: ["sound"],
-          15: ["editing", "motion"], 16: ["editing"], 17: ["render", "qc"], 18: ["assets"]}
-IO = {"research": ("topic", "research.md, sources.json"), "hook": ("research.md", "hook options"),
-      "script": ("research.md, hook", "script.md"), "direction": ("script.md", "creative-brief.md"),
-      "voiceover": ("script.md", "voiceover.wav, word-timestamps.json"),
-      "storyboard": ("script.md, word-timestamps.json", "storyboard.json"), "assets": ("storyboard.json", "asset-manifest.json"),
-      "animation": ("storyboard.json, assets", "scene renders"), "motion": ("storyboard.json", "animation-timeline.json"),
-      "editing": ("scene renders, voiceover.wav", "edit-decision-list.json"), "sound": ("animation-timeline.json", "sound-cues.json"),
-      "captions": ("word-timestamps.json", "captions.srt"), "render": ("edit-decision-list.json", "final.mp4"),
-      "qc": ("final.mp4", "quality-report.json")}
-NOTE = re.compile(r"ELEVENLABS_API_KEY|FAL_KEY|HEYGEN_API_KEY|GEMINI_API_KEY|OPENAI_API_KEY|MESHY_API_KEY")
+VIDEO = r"video|animat|storyboard|voice[- ]?over|captions?|subtitle|motion graphic|shorts\b|reels?\b|sound effect"
 
 
-def read(name):
-    d = lib.SKILLS / name
-    text = ""
-    if (d / "SKILL.md").exists():
-        text = (d / "SKILL.md").read_text(errors="ignore")
-    return text
+def catalog():
+    return json.loads((lib.ROOT / "data" / "skills.json").read_text())
 
 
-def repos():
-    out, inv = {}, lib.ROOT / "local" / "inventory.md"
-    if inv.exists():
-        for line in inv.read_text().splitlines():
+def inventory_sources():
+    out, f = {}, lib.ROOT / "local" / "inventory.md"
+    if f.exists():
+        for line in f.read_text().splitlines():
             m = re.match(r"^([\w.-]+/[\w.-]+): (.*)$", line)
             if m:
                 for n in re.findall(r"/([\w:.-]+)", m[2]):
@@ -37,43 +28,62 @@ def repos():
     return out
 
 
+def inventory_names():
+    f = lib.ROOT / "local" / "inventory.md"
+    if not f.exists():
+        return {}
+    out, cat = {}, 0
+    for line in f.read_text().splitlines():
+        m = re.match(r"## (\d+)\.", line)
+        if m:
+            cat = int(m[1])
+        elif cat:
+            for n in re.findall(r"(?:^|\s)/([\w:.-]+)", line):
+                out.setdefault(n, cat)
+    return out
+
+
+def build(env=None):
+    env = env or lib.environment()
+    installed, sources = lib.installed_skills(), inventory_sources()
+    records = {r["name"]: dict(r, origin="catalog") for r in catalog()}
+    for name, category in inventory_names().items():
+        records.setdefault(name, {"name": name, "category_id": category, "origin": "inventory"})
+    for name, info in installed.items():
+        if name not in records and name != lib.ROOT.name and re.search(VIDEO, info["description"], re.I):
+            records[name] = {"name": name, "category_id": 0, "origin": "discovered"}
+    for name, r in records.items():
+        info = installed.get(name)
+        if info:  # the skill's own text is better evidence than the catalog snapshot
+            r.update(classify(name, r.get("category_id", 0), info["description"]))
+            r.update(path=info["path"], purpose=info["description"][:400], duplicates=info["duplicates"])
+        else:
+            for k, v in classify(name, r.get("category_id", 0), "").items():
+                r.setdefault(k, v)
+        if name in sources:
+            r["source"] = sources[name]
+        r["status"], r["status_reason"] = lib.status(r, installed, env)
+        outputs = [o for s in STAGES.values() if s[3] in r["stages"][:1] for o in s[2]]
+        r["outputs"] = outputs
+    return list(records.values())
+
+
 def main():
-    env, cat, source = lib.environment(), lib.catalog(), repos()
-    records = []
-    for name, c in cat.items():
-        text = read(name)
-        m = re.search(r"^description:\s*(.+)$", text, re.M)
-        desc = m[1].strip().strip("\"'>|") if m else ""
-        state, why = lib.status(name, c, env)
-        stages = STAGES.get(c, ["assets"])
-        need = lib.requirement(name, c)
-        records.append({
-            "name": name, "repository": source.get(name, "not recorded"), "category": c,
-            "purpose": desc[:300] or "see SKILL.md", "secondary": stages[1:], "stages": stages,
-            "inputs": IO[stages[0]][0], "outputs": IO[stages[0]][1],
-            "dependencies": [t for t in ("ffmpeg", "node", "python") if t in text.lower()],
-            "software": need if need and not need.endswith("KEY") else "",
-            "services": sorted(set(NOTE.findall(text))),
-            "execution": "cloud" if need and need.endswith("KEY") else "local",
-            "status": state, "status_reason": why,
-            "compatibility": "writes only the outputs of its stage (see production-contracts)",
-            "overlaps": "other skills in category %d" % c,
-            "select_when": "the current stage is %s and the request matches its purpose" % stages[0],
-            "avoid_when": why or "another skill already owns this stage",
-            "fallbacks": [n for n, k in cat.items() if k == c and n != name
-                          and lib.status(n, k, env)[0] == "AVAILABLE"][:3],
-        })
+    records = build()
+    by_stage = {}
+    for r in records:
+        if r["status"] in lib.USABLE and r["stages"]:
+            by_stage.setdefault(r["stages"][0], []).append(r["name"])
+    for r in records:
+        r["alternatives"] = [n for n in by_stage.get((r["stages"] or [None])[0], []) if n != r["name"]][:3]
     out = lib.ROOT / "local"
     out.mkdir(exist_ok=True)
     (out / "registry.json").write_text(json.dumps(records, indent=1))
-    md = ["# Skill registry (generated; fields are derived from each skill's own files)"]
-    for r in records:
-        md.append("- /{name} | cat {category} | {status} {status_reason} | {repository}\n  {purpose}".format(**r))
-    (out / "registry.md").write_text("\n".join(md) + "\n")
     count = {}
     for r in records:
         count[r["status"]] = count.get(r["status"], 0) + 1
-    print(len(records), "skills catalogued", count)
+    print(len(records), "skills in the local registry", count,
+          "| discovered beyond catalog:", sum(r["origin"] == "discovered" for r in records))
 
 
 if __name__ == "__main__":

@@ -1,13 +1,11 @@
 # Dependencies
-| Need | Used by | Without it |
-|---|---|---|
-| ffmpeg, ffprobe | render, checks | stop and report |
-| Node 22+ | HyperFrames, Remotion, web 3D | ffmpeg-only motion, and say so |
-| Blender | Blender skills | web 3D engine |
-| Premiere, After Effects, Resolve, Final Cut | pro app skills | HyperFrames, Remotion, ffmpeg |
-| manim | math animation skills | chosen engine |
-| ELEVENLABS_API_KEY | cloud voice and sound | local voice, generated or licensed sound |
-| FAL_KEY | cloud media | draw assets in code |
-| HEYGEN_API_KEY | avatar video | motion graphics |
+| Need | Without it |
+|---|---|
+| Python 3.9+, ffmpeg and ffprobe 6+ | stop |
+| Node 22+, HyperFrames or Remotion, a browser | ask before installing |
+| Blender | web 3D, and tell the owner |
+| manim | draw the math in the chosen engine |
+| Premiere, After Effects, Resolve, Final Cut | the chosen engine and ffmpeg |
+| paid voice or media keys | local voice, assets drawn in code |
 
-Run `scripts/check_dependencies.py` to see the real state. Never install large apps, buy plans, spend credits or connect services without approval.
+Registry states: available, configured (key present, never tested), unavailable, not_installed, requires_approval. Installed does not mean proven to work.
