@@ -1,0 +1,19 @@
+{
+ "scenes": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "end": 3.0,
+   "narration": "",
+   "visual": "",
+   "characters": [],
+   "objects": [],
+   "animation": "",
+   "camera": "",
+   "text": "",
+   "transition": "",
+   "sfx": [],
+   "assets": []
+  }
+ ]
+}

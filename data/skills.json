@@ -1,0 +1,6461 @@
+[
+ {
+  "name": "cartoon-3d-short-mromidev",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "short-animation-skill",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gyoridavid/short-animation-skills"
+ },
+ {
+  "name": "motion-styles",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "remotion-shorts-skill",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/social-media-skills/remotion-shorts-skill"
+ },
+ {
+  "name": "faceless-shorts",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Mohsinraza23/faceless-shorts"
+ },
+ {
+  "name": "faceless-shorts-bilalnaseer",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/bilalnaseer/faceless-youtube-shorts"
+ },
+ {
+  "name": "automate-linkedin",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "find-broll-blotato",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "brand-brief",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "make-video-blotato",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "edit-first-draft",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "sound-design-blotato",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "post-grader",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "repurpose",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "automate-instagram",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "viral-hooks",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "setup",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "post-scheduler",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "automate-facebook",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "apply-graphics",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "content-coach-blotato",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "personal-brand-os",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "automate-youtube",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "quality-check",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "generate",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "seo-agent",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "capture-broll",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "reaction-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "post-writer",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "reverse-engineer",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "automate-twitter",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/blotato/contentskills"
+ },
+ {
+  "name": "broll",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "clips",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "editing",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "insta-audit",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "outliers",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "publish",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "posts to accounts",
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "short-editing",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "ships unverified programs",
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "short-translate",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "steal",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "studio-script",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "studio-setup",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "changes settings or schedules jobs",
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "vox",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "youtube-editing",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Melvynx/video-agent-skills"
+ },
+ {
+  "name": "reverse-any-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "style-sampling",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "agent-wrapped",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "changelog-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "oversized-cursor",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "captions-overlay",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "seam-craft",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "cut-the-curve",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "motion-doctrine",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "remotion-to-hyperframes",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "figma",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "media-use",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "slideshow",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/hyperframes"
+ },
+ {
+  "name": "cut-mistakes",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "cut-silences",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "edit-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "gsap",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "hyperframes-video-beats",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "make-a-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "motion-showreel",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "short-form-edit",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "short-form-video",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "style-library",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "video-storytelling",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "website-to-hyperframes",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "hyperframes",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "hyperframes-cli",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "hyperframes-registry",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/nateherkai/herk-edit-kit"
+ },
+ {
+  "name": "motion-graphics-cskwork",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/cskwork/motion-graphics-skill"
+ },
+ {
+  "name": "motion-director",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/hideewsj-maker/motion-skills"
+ },
+ {
+  "name": "everything-video-editing",
+  "category": "Shorts, tiktok and reels",
+  "stage": "production",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/CodeWithYeasin/Everything-VideoEditing-Skill-EVS"
+ },
+ {
+  "name": "cartoon-shorts",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Matteoikarieth96/cartoon-shorts-skill"
+ },
+ {
+  "name": "story-animator",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/deenukhan/story-animator"
+ },
+ {
+  "name": "stickman-shorts",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "code-cartoon",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/krisuuu2/code-cartoon-skill"
+ },
+ {
+  "name": "code-animation",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/krisuuu2/code-animation-skill"
+ },
+ {
+  "name": "animate-jxngrx",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jxngrx/animate-skills"
+ },
+ {
+  "name": "animate",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jxngrx/animate-skills"
+ },
+ {
+  "name": "cartoon-3d-short",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TegsCode/cartoon-3d-short"
+ },
+ {
+  "name": "stick-figure",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "breakdown",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "minimalistic-graphics",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "zach-d-films",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "graph",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "zach-3d-films",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "low-poly",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "kurzgesagt",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "map-route",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "minecraft",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "dan-koe",
+  "category": "Cartoon and 2d animation",
+  "stage": "animation",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "blender-film-mromidev",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null
+ },
+ {
+  "name": "blender-forest",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null
+ },
+ {
+  "name": "blender-car-film",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null
+ },
+ {
+  "name": "lowpoly-shorts",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NurMohammadDuari/lowpoly-shorts-skill"
+ },
+ {
+  "name": "blender-film",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/manfye/blender-film-making"
+ },
+ {
+  "name": "blender-film-making",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/manfye/blender-film-making"
+ },
+ {
+  "name": "start-blender-film",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/manfye/blender-film-making"
+ },
+ {
+  "name": "cinematicanimation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/aaksa/cinematicanimation"
+ },
+ {
+  "name": "beta-version-blox-studio",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/BetaVersionHQ/beta-version-blox-studio"
+ },
+ {
+  "name": "three-d-finishing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-hands-contacts",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-lookdev",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-rigging",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-mise-en-scene",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-character-modeling",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-staging",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-face-modeling",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-motion-principles",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-modeling",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-quality-review",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "procedural-blender-animation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "three-d-body-animation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/remi-kailli/blender-procedural-animation-skill"
+ },
+ {
+  "name": "manga-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "asset-optimization",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "qa-review",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "export-pipeline",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-shooter",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "materials",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "hd-2d-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "blender-director",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "primary",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "hard-surface",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "indie-horror-aesthetics",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "frutiger-aero-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "cloth-sim",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "mascot-puppet-horror",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "unreal-export",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "pixel-art-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "physics-sim",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-racing-sports",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "visual-console-eras",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-stealth",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "painterly-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-open-world-sandbox",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "cosmic-eldritch-horror",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "retro-16bit-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "stop-motion-craft-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "fantasy-worlds",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-action-combat",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "godot-export",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "prop-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "procedural-modeling",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "cartoon-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "camera-cinematography",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-rpg",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "scene-assembly",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "animation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "dream-surreal-mood",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "anime-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "geometry-nodes",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "analog-found-footage-horror",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "vehicle-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "cozy-wholesome-mood",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "biome-worlds",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "retro-8bit-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "vegetation-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "psx-horror-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "stylized-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "dark-gritty-mood",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "body-horror-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-puzzle-platformer",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "lookdev",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-card-party-idle",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "creature-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "compositing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "horror-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "apocalypse-worlds",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "dream-weirdcore-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-soulslike",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "lowpoly-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "meshy-3d",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "archviz",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "hair-groom",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-survival",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "character-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "neon-retrofuturism",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "noir-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "set-dressing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "vector-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "historical-worlds",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "liminal-space-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "collision-proxy",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "brutalist-mood",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "rendering",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "lighting",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "hand-painted-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "unity-export",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "sci-fi-punk-worlds",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "isometric-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "rigging",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "chibi-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-metroidvania-roguelike",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "environment-artist",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "realistic-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-narrative-vn",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "folk-horror-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "voxel-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "comic-book-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "genre-strategy-sim",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "character-archetypes",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "blender-modeler",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "lod-pipeline",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "minimalist-style",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "uv-workflow",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "retopology",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "sculpting",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "texture-workflow",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "vfx-fx",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/arjun988/blender-skills"
+ },
+ {
+  "name": "blender-camera-framing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-retopology-uv",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-stylized-npr",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-asset-qa",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-export-pipelines",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-hardsurface-modeling",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-core",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-character-rigging",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-animation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-pipeline-automation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-clothing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-facial-shapekeys",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-environment-kits",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-texture-baking",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-scene-setup",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-hair-grooming",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-video-editing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-gaussian-splats",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-weather-fx",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-game-optimization",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-simulation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-geometry-nodes",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-pbr-materials",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-sculpting",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-addon-development",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-rendering",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-lighting-lookdev",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "blender-compositing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": "blender",
+  "ask_first_reason": null,
+  "source": "https://github.com/EL4CTEO/blender-skills"
+ },
+ {
+  "name": "threejs-errors-performance",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-errors-rendering",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-syntax-controls",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-syntax-geometries",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-syntax-shaders",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-syntax-materials",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-syntax-loaders",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-core-renderer",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-core-math",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-core-raycaster",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-core-scene-graph",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-react-three-fiber",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-drei",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-physics",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-xr",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-webgpu",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-audio",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-shadows",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-lighting",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-animation",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-post-processing",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-impl-ifc-viewer",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-agents-model-optimizer",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "threejs-agents-scene-builder",
+  "category": "3d, blender and three.js",
+  "stage": "3d",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "remotion-elements",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-license",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-maps",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-captions",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-best-practices",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-create",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-markup",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-multimedia",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-docs",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-render",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-upgrade",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-studio",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-saas",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "remotion-interactivity",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ {
+  "name": "explainer-default",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "explainer-engaging",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "explainer-high-energy",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "motion-broll",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "object-separation",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "sound-effects-barty",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "sound-effects",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/Barty-Bart/motion-graphics"
+ },
+ {
+  "name": "cinetic",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Leonxlnx/cinetic"
+ },
+ {
+  "name": "cinetic-studio",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Leonxlnx/cinetic"
+ },
+ {
+  "name": "onetake",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/feitangyuan/onetake"
+ },
+ {
+  "name": "motion-video-director",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/mattypark/Motion-graphics-skill"
+ },
+ {
+  "name": "motioncraft",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/ahmdd4vd/MotionCraft"
+ },
+ {
+  "name": "motion-design",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "review-loop",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "sound-design-whaleyxbt",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "web-sims",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "motion-design-howseen",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "article-highlights",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+ },
+ {
+  "name": "cinematic-camera",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+ },
+ {
+  "name": "motion-graphics-liamrjohnston",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+ },
+ {
+  "name": "terminal-inserts",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+ },
+ {
+  "name": "motion-graphics",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Liamrjohnston/remotion-motion-graphics-skill"
+ },
+ {
+  "name": "remotion-motion-graphics",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "motion-graphics-mort1d",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Mort1d/motion-graphics-skills"
+ },
+ {
+  "name": "motion-video",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/mos-ski/motion-video-skill"
+ },
+ {
+  "name": "motion-graphic",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/hculap/skill-motion-graphic"
+ },
+ {
+  "name": "motion-studio",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "hyperframes-motion-reel",
+  "category": "Motion graphics, transitions and vfx",
+  "stage": "motion",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "explainer-video",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/manoletre/explainer-video"
+ },
+ {
+  "name": "explainer-yaxin9luo",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Yaxin9Luo/explainer-skill"
+ },
+ {
+  "name": "motion-canvas",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/apoorvlathey/motion-canvas-skills"
+ },
+ {
+  "name": "motion-render",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/umiyosh/motion-render"
+ },
+ {
+  "name": "motion-render-rich",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/umiyosh/motion-render"
+ },
+ {
+  "name": "motion-explainer",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Marwanenoudouar10/motion-explainer"
+ },
+ {
+  "name": "manim-animation",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": "manim",
+  "ask_first_reason": null,
+  "source": "https://github.com/Mraj23/manim-skill"
+ },
+ {
+  "name": "manim-skill",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": "manim",
+  "ask_first_reason": null,
+  "source": "https://github.com/Yusuke710/manim-skill"
+ },
+ {
+  "name": "video-course",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": "manim",
+  "ask_first_reason": null
+ },
+ {
+  "name": "manim",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": "manim",
+  "ask_first_reason": null
+ },
+ {
+  "name": "make",
+  "category": "Educational and science explainers",
+  "stage": "explainer",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/blen-labs/explainer-video"
+ },
+ {
+  "name": "hooks",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/opus-pro/reel-runbook"
+ },
+ {
+  "name": "topics",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/opus-pro/reel-runbook"
+ },
+ {
+  "name": "virality-ootto",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "viral-hooks-rediumvex",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/rediumvex/viral-hooks-skill"
+ },
+ {
+  "name": "viral-reel-playbook",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/s77sh/viral-reel-playbook"
+ },
+ {
+  "name": "viral-tiktok-content",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-hooks-vyralcontent",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-youtube-shorts",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-short-form",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-instagram-reels",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-short-form-ideas",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral-captions-and-ctas",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/vyralcontent/content-skills"
+ },
+ {
+  "name": "viral",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tenfoldmarc/viral-skill"
+ },
+ {
+  "name": "edit-style-clone",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/LucaXav/content-coach"
+ },
+ {
+  "name": "script-coach",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/LucaXav/content-coach"
+ },
+ {
+  "name": "content-coach",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/LucaXav/content-coach"
+ },
+ {
+  "name": "script-writer-muhammadalinazarov",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "creative-video-editor",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-editor-muhammadalinazarov",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "youtube-script-writer",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/raroque/boop-agent"
+ },
+ {
+  "name": "competitor-report",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "content-team",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "content-ideas",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "ig-competitor-research",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "anti-slop-interview",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "offer-builder",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "script-writer-criscatalyst",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "outliers-criscatalyst",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "daily-threads",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "mindcraft",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "hemingway",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "video-breakdown-criscatalyst",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "transcribe-criscatalyst",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/criscatalyst/creator-skills"
+ },
+ {
+  "name": "virality",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Jakeschincariol/master-skills"
+ },
+ {
+  "name": "edit",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Jakeschincariol/master-skills"
+ },
+ {
+  "name": "build",
+  "category": "Hooks, retention and short-form scripts",
+  "stage": "hook and script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Jakeschincariol/master-skills"
+ },
+ {
+  "name": "script-breakdown",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "audit-channel-risk",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "thumbnail-concepts",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "roast-channel",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "video-ideation",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "reverse-engineer-niche",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "niche-validator",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "title-formulas",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "creator-prospecting",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "tubelab-mcp",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "niche-watchlist",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "niche-finder",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "comment-mining",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "sponsor-prospecting",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "revenue-maxxing",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "reverse-engineer-channel",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "niche-bending",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "remarkable-ideas",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "trend-report",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "name": "meta-ad-spy",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "creator-teardown",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "viral-hooks-fetchproof",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "reddit-pain-points",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "link-in-bio",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "sponsor-discovery",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "youtube-transcript",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/fetchproof/skill"
+ },
+ {
+  "name": "studio-setup-scrollmark",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "repurpose-engine",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "brand-kit",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-looks",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-soundtrack",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "subject-compositing",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "video-formats",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-library-fx",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-captions",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "audio-acquisition",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "trend-radar",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "voice-matching",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-camera-directing",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-sfx-sparse",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-transitions",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-versions",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-plan-and-check",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "read-the-room",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-beat-sync",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "hook-anatomy",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "media-acquisition",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "editor-motion-graphics",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "edit-handoff",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "video-production",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "agent-interview",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "platform-fluency",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "content-autopsy",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/scrollmark/social-skills"
+ },
+ {
+  "name": "yt-brief",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+ },
+ {
+  "name": "yt-outline",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+ },
+ {
+  "name": "yt-packaging",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+ },
+ {
+  "name": "yt-research",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+ },
+ {
+  "name": "yt-ideation",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/costrict-plugins-repo/github-trending-youtube-strategy"
+ },
+ {
+  "name": "viral-breakdown",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "content-creator",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/allangrds/influencer-skill"
+ },
+ {
+  "name": "brand-setup",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/allangrds/influencer-skill"
+ },
+ {
+  "name": "viral-clip-finder",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/phillipalcock/viral-clip-finder"
+ },
+ {
+  "name": "walkie-voiceover",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "silent-product-demo",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "feature-video",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "creator-video",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "social-video-hooks",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "video-brand-system",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "narrated-product-film",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "brand-film",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "video-thumbnails",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "ui-component-clip",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "brand-grid-video",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "ui-tutorial-video",
+  "category": "Ideas, trends and content planning",
+  "stage": "research",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/adamperlis/video-skills"
+ },
+ {
+  "name": "screenwriting-reimagine",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-lint",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-export",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-refactor",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-character",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-beats",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "screenwriting-ingest",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "image-generation",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/salomonMuriel/media-production-skills"
+ },
+ {
+  "name": "scriptwriting",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/salomonMuriel/media-production-skills"
+ },
+ {
+  "name": "sound-design-salomonmuriel",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/salomonMuriel/media-production-skills"
+ },
+ {
+  "name": "video-director",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/salomonMuriel/media-production-skills"
+ },
+ {
+  "name": "voice-direction",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/salomonMuriel/media-production-skills"
+ },
+ {
+  "name": "narration",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "inktofilm",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/yingwang/inktofilm"
+ },
+ {
+  "name": "cinematic-film",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Sandeep-Presents/cinematic-skill"
+ },
+ {
+  "name": "editor-reels",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-editor-askitar",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "what-if-arabic",
+  "category": "Storytelling and screenwriting",
+  "stage": "script",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/AhmadMkhlalati/what-if-arabic"
+ },
+ {
+  "name": "storyboard-chefy3x",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Chefy3x/storyboard-skill"
+ },
+ {
+  "name": "storyboard-samgutentag",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/samgutentag/storyboard-skill"
+ },
+ {
+  "name": "storyboard",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/matt-j-penny/storyboard"
+ },
+ {
+  "name": "directing-cinematic-storyboards",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/hosnye/directing-cinematic-storyboards"
+ },
+ {
+  "name": "shot-list",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Benitoow/cinema-skills"
+ },
+ {
+  "name": "scene-breakdown",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Benitoow/cinema-skills"
+ },
+ {
+  "name": "color-script",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Benitoow/cinema-skills"
+ },
+ {
+  "name": "export-checklist",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Benitoow/cinema-skills"
+ },
+ {
+  "name": "cut-list",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Benitoow/cinema-skills"
+ },
+ {
+  "name": "cinematic-director",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/wuwangzhang1216/DirectorSKILL"
+ },
+ {
+  "name": "take",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/XucroYuri/take"
+ },
+ {
+  "name": "app-designer",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "postage-collage",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "slide-craft",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "dither-diorama",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "saas-promo",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "rossark-motion-skill",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "xray-scroll",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "frosted-figure",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "sketchbook-portfolio",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "pixel-showcase",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "typographic-sticker-ui",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "photoreal-spot",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "doc-shorts",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "anatomy",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "scientific-figure-making-ishaankalra2103",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "riso-rooms",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "colorfigures",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "dimensional-drawing",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "hand-drawn-canvas-animation",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "spider-verse-look",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "iso-sim-town",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "ink-abstraction",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "painted-anime-film",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "logo-intro",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "motionsites-web-builder",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "sports-ad",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "morning-debrief",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "changes settings or schedules jobs",
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "fframes-fx",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "launch-promo",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "web-designer",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "pixel-rebuild",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "console-maker",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "motion-prompts",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "kawaii-pink",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "motion-reel",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "dimensional-drawing-motion",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "isometric-svg",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "ascii-tiles",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "3d-deep-explainer",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "hairline-create-ishaankalra2103",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "sketch-storyboarding",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "comic-cover",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "motion-replica",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "signal-print",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "morph-tile-loop",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "dither-reveal",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/IshaanKalra2103/creative-skills"
+ },
+ {
+  "name": "motion-educator",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/zeative/motion-educator"
+ },
+ {
+  "name": "product-launch-video-everyinc",
+  "category": "Storyboards and pre-production",
+  "stage": "storyboard",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EveryInc/product-launch-video"
+ },
+ {
+  "name": "video-prompt-director",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "character-consistency",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-shotcraft",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Vincentwei1021/video-shotcraft"
+ },
+ {
+  "name": "video-shotcraft-louiseliu",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/louiseliu/hyperFrames-video-shotcraft"
+ },
+ {
+  "name": "business-motion-film-echris6",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/echris6/motion-video-kit"
+ },
+ {
+  "name": "video-studio",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/BAKUGOS1/video-studio"
+ },
+ {
+  "name": "kit-to-clip",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/JimmySadek/kit-to-clip"
+ },
+ {
+  "name": "painted-animation",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tuzhechen2005/opus-video-skills"
+ },
+ {
+  "name": "kinetic-reel",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tuzhechen2005/opus-video-skills"
+ },
+ {
+  "name": "slack-demo-video",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jerelvelarde/demo-skills"
+ },
+ {
+  "name": "launch-video",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jerelvelarde/demo-skills"
+ },
+ {
+  "name": "ui-mockup-video",
+  "category": "Creative direction and cinematic production",
+  "stage": "direction",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jerelvelarde/demo-skills"
+ },
+ {
+  "name": "agents",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "migration",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "onboarding",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "realtime",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "speech-engine",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "music",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "speech-to-text",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "voice-isolator",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "text-to-speech",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "primary",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "voice-changer",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "dubbing",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "setup-api-key",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "changes settings or schedules jobs",
+  "source": "https://github.com/elevenlabs/skills"
+ },
+ {
+  "name": "architect-troubleshoot-tool-errors",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-explain-test-runs",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-post-call-data",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-manage-procedures",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-create-client-tool",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-agent-memory",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "fix-agent-qa-ticket",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-branches-versions-merge",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-get-agent-ci-green",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-schedule-launch",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-turn-taking-latency",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-edit-existing-tool",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-edit-workflows",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-migrate-to-procedures",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-create-simulation-test",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-secure-for-production",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-update-config-safely",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-create-tool-test",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-edit-string-fields",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "agent-simplification",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-create-webhook-tool",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-mock-all-tools",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "code-tools",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-migrate-from-competitor",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-structured-procedures",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-generate-agent",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-review-live-calls",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "architect-explore-agent",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "creative-studio",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "agents-platform",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/elevenlabs/plugin"
+ },
+ {
+  "name": "speech-to-text-noizai",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "text-to-music",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "template-skill",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "sound-fx",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "characteristic-voice",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "video-translation",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "music-video",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "daily-news-caster",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "chat-with-anyone",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "tts",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/NoizAI/skills"
+ },
+ {
+  "name": "create-audio",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/imehr/create-audio-skill"
+ },
+ {
+  "name": "tts-captjt",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/captjt/skill-tts"
+ },
+ {
+  "name": "elevenlabs",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": "ELEVENLABS_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/0-to-1-Labs/elevenlabs"
+ },
+ {
+  "name": "narrate",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "setup-melodic",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "changes settings or schedules jobs"
+ },
+ {
+  "name": "remotion-voice-video",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jesalshaji/remotion-voice-video-skill"
+ },
+ {
+  "name": "video-engine",
+  "category": "Voiceover and text-to-speech",
+  "stage": "voiceover",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/ninjasweb/video-engine-skill"
+ },
+ {
+  "name": "cinetic-jdjf39",
+  "category": "Transcription, voice isolation and captions",
+  "stage": "captions",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jdjf39/video-creator-skills"
+ },
+ {
+  "name": "motion-director-jdjf39",
+  "category": "Transcription, voice isolation and captions",
+  "stage": "captions",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jdjf39/video-creator-skills"
+ },
+ {
+  "name": "reel-editor-jdjf39",
+  "category": "Transcription, voice isolation and captions",
+  "stage": "captions",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jdjf39/video-creator-skills"
+ },
+ {
+  "name": "motionmaxxing",
+  "category": "Transcription, voice isolation and captions",
+  "stage": "captions",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/jdjf39/video-creator-skills"
+ },
+ {
+  "name": "watch-video",
+  "category": "Transcription, voice isolation and captions",
+  "stage": "captions",
+  "role": "ask first",
+  "requires": null,
+  "ask_first_reason": "reads browser cookies",
+  "source": "https://github.com/jdjf39/video-creator-skills"
+ },
+ {
+  "name": "fireship-style-short",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "split-animated-short",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "fireship-style-edit",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "longform-animated-talking-head",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "split-animated-talking-head",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "reverse-engineer-kevinbadi",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kevinbadi/open-edits"
+ },
+ {
+  "name": "long-form",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "split-screen",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "behind-the-person",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "trial-reels",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "visual-notes",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "shape-shift",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "picture-stack",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "orbit-reel",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "storytelling",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "ranking-list",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "scene-switch",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "explainer",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "reel-machine",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Jacobmedford/reel-machine"
+ },
+ {
+  "name": "make-video",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "motion-design-edit",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "reel-script",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-edit",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-edit-longform",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "reel-editor",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/sunithvs/video-agent-skill"
+ },
+ {
+  "name": "youtube-editor",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/sunithvs/video-agent-skill"
+ },
+ {
+  "name": "analyze-video-editing",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gitethanwoo/video-editing"
+ },
+ {
+  "name": "find-broll",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gitethanwoo/video-editing"
+ },
+ {
+  "name": "make-product-video",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gitethanwoo/video-editing"
+ },
+ {
+  "name": "record-agent-browser-demo",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gitethanwoo/video-editing"
+ },
+ {
+  "name": "video-editing",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/gitethanwoo/video-editing"
+ },
+ {
+  "name": "audio-edit",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "captions",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "color-grade",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "cutting-rhythm",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "editor",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "edl-edit",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "filler-removal",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "reframe-social",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "remotion-graphics",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "video-overlay",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "video-transitions",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/agamm/video-agent"
+ },
+ {
+  "name": "editwithme",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tanwithme/editwithme"
+ },
+ {
+  "name": "editable-export",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "media-picker",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "sound-design",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "talking-head-cut",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "transcribe",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "video-breakdown",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "video-check",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/EditAtlas/skills"
+ },
+ {
+  "name": "vaibhav-video-editor",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/V413havai/vaibhav-video-editor"
+ },
+ {
+  "name": "video-edit-tenfoldmarc",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tenfoldmarc/video-edit-skill"
+ },
+ {
+  "name": "video-editor-yours2grab",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/yours2grab/video-editor"
+ },
+ {
+  "name": "video-editing-agenticluke",
+  "category": "Video editing and compositing",
+  "stage": "editing",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "procedural-sfx",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/bianbianzhu/procedural-sfx"
+ },
+ {
+  "name": "add-zooms",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "business-makeover",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "business-motion-film",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "collage",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "contractor-styles",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "editing-videos",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "ghost-editor",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "lemo-opuscar",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "lower-thirds",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "ranked-list",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "real-estate-styles",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "real-sfx",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "short-form-retention",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "tier-list",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "trend-style-copy",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-editing-god-mode",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-structure-analyzer",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "youtube-packaging",
+  "category": "Sound effects and sound design",
+  "stage": "sound",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "after-effects-aedev",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/aedev-tools/adobe-agent-skills"
+ },
+ {
+  "name": "premiere-bridge",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "premiere",
+  "ask_first_reason": null
+ },
+ {
+  "name": "premiere-connector",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "premiere",
+  "ask_first_reason": null,
+  "source": "https://github.com/zahediamrei/prmcp"
+ },
+ {
+  "name": "run-ae-motion",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/dha-aa/ae-motion"
+ },
+ {
+  "name": "premiere-sfx-design",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "premiere",
+  "ask_first_reason": null
+ },
+ {
+  "name": "after-effects-scripting",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null
+ },
+ {
+  "name": "ae-compose",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/epol1/cc-mcp-public"
+ },
+ {
+  "name": "pr-cut",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "premiere",
+  "ask_first_reason": null,
+  "source": "https://github.com/epol1/cc-mcp-public"
+ },
+ {
+  "name": "ae-explainer-engaging",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-explainer-high-energy",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-motion-broll",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-motion-core",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-object-separation",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-explainer-default",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-remotion-bridge",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-broadcast-graphics",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "ae-sound-effects",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/pouulll/after-effects-mcp-extended"
+ },
+ {
+  "name": "automating-after-effects-from-code",
+  "category": "Premiere pro and after effects",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "after_effects",
+  "ask_first_reason": null,
+  "source": "https://github.com/prvctice/after-effects-agent-skill"
+ },
+ {
+  "name": "openedit-creative",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-editing",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-motion-design",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-premiere-computer-use",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "premiere",
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-resolve-computer-use",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": "resolve",
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-review",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-rhythm",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-shorts",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-shots",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "openedit-stock-media",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/Davdadev/Openedit"
+ },
+ {
+  "name": "editor-makemyclip",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/MakeMyClip/editor"
+ },
+ {
+  "name": "tubeai-mcp",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tubeai-app/tubeai-skills"
+ },
+ {
+  "name": "tubeai-video",
+  "category": "Resolve and final cut",
+  "stage": "pro apps",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/tubeai-app/tubeai-skills"
+ },
+ {
+  "name": "ffmpeg-skill",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "primary",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kajisho5/ffmpeg-skill"
+ },
+ {
+  "name": "video-editing-skill",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/kajisho5/video-editing-skill"
+ },
+ {
+  "name": "ffmpeg-usage",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/muhammaddadu/ffmpeg-skill"
+ },
+ {
+  "name": "ffmpeg-dabrlin",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/DabRlin/ffmpeg-skills"
+ },
+ {
+  "name": "ffmpeg",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/DabRlin/ffmpeg-skills"
+ },
+ {
+  "name": "ffmpeg-n0an",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/n0an/ffmpeg-skill"
+ },
+ {
+  "name": "ecc:video-editing",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/affaan-m/ECC"
+ },
+ {
+  "name": "veast",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/hajoeun/skills"
+ },
+ {
+  "name": "video-debug",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "supporting",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/hajoeun/skills"
+ },
+ {
+  "name": "video-editor",
+  "category": "Rendering and post-production",
+  "stage": "render",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null,
+  "source": "https://github.com/hajoeun/skills"
+ },
+ {
+  "name": "fal-recipes",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fan-cam",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "ecommerce-product-photography",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "branded-graphics",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "storyboard-to-short-film",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "localize-and-repurpose",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "ugc",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-gamedev",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-video-generation",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-workflow",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "character-design",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-shot-craft",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-motion-graphics",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-redesign",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-media",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "genmedia-workflow",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "h3-cinematic-prompter",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-video-production",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "commercial",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-models-catalog",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "storytelling-fal",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "wrap-it-up",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-script-writer",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "marketing",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "photo-editing",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "reels-creator",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "model-routing",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "cinematography",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "game-asset-production",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-regenerate-3d",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-prompting",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "character-sheet",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "product-ad-campaign",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "video-compositing",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ },
+ {
+  "name": "genmedia",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "fal-audio-generation",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "FAL_KEY",
+  "ask_first_reason": null
+ },
+ {
+  "name": "heygen-avatar",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "HEYGEN_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/skills"
+ },
+ {
+  "name": "heygen-translate",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "HEYGEN_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/skills"
+ },
+ {
+  "name": "heygen-video",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": "HEYGEN_API_KEY",
+  "ask_first_reason": null,
+  "source": "https://github.com/heygen-com/skills"
+ },
+ {
+  "name": "quickdesign",
+  "category": "Video and image generation",
+  "stage": "assets",
+  "role": "specialized",
+  "requires": null,
+  "ask_first_reason": null
+ }
+]
